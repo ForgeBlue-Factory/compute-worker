@@ -77,3 +77,8 @@ Owner explicitly selected Alternative A conditionally: durably preserve authenti
 ## ODR-002 Requirements & Acceptance Criteria — 2026-12-19
 
 Created `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md` and CAR15 cross-audit. The proposal defines 20 functional requirements, 11 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios. Private/public documents each contain 243 lines; normalized text parity verified. No tests were run. No normative protocol/schema/vector or executable changes; ODR-002 remains conditional and CPR Lease A/B remains open.
+
+
+## 2026-12-19 — Durable Receipt Ledger Design 0.1.0 / CAR16
+
+Created `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md` and `memory/AUDITS/2026-12-19-durable-receipt-ledger-design-cross-audit.md` on the private working branch. The proposal covers receipt durability/ACK semantics, exact-byte binding, idempotency, topology alternatives, failover/fencing, cross-store recovery, failure matrix, security, operations, backup, retention, and open design decisions. CAR16 result PASS WITH OPEN GATES; author documentation review only. No topology or numeric durability guarantee selected. No tests, fault injection, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
