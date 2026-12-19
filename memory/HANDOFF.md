@@ -113,3 +113,11 @@ Decision brief: `contracts/protocol/RESULT-RECEIPT-BOUNDARY-OWNER-DECISION-BRIEF
 Review: `memory/AUDITS/2026-12-19-result-receipt-owner-decision-brief-review.md`.
 
 Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidence, or REJECT each ODR-001..006. CPR Lease terminalization A/B remains a separate explicit choice. No protocol option has been accepted. After owner decisions, prepare coordinated normative revisions and executable vectors; worker implementation still requires separate authorization.
+
+
+## ODR-001 owner decision — 2026-12-19
+
+- Owner selected Model A: durable authenticated-ingress receipt ledger, conditionally.
+- Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
+- ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
+- No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
