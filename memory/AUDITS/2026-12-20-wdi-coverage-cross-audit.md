@@ -4,7 +4,7 @@
 - Date: 2026-12-20
 - Status: PASS WITH OPEN GATES
 - Scope: cross-repository document and API-evidence consistency review
-- Evidence: CWP-WDI-COV-0.1.0 / CWP-WDI-COV-0.1.0
+- Evidence: CWP-WDI-COV-0.1.0
 
 ## Findings
 
