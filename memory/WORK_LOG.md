@@ -82,3 +82,8 @@ Created `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.m
 ## 2026-12-19 — Durable Receipt Ledger Design 0.1.0 / CAR16
 
 Created `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md` and `memory/AUDITS/2026-12-19-durable-receipt-ledger-design-cross-audit.md` on the private working branch. The proposal covers receipt durability/ACK semantics, exact-byte binding, idempotency, topology alternatives, failover/fencing, cross-store recovery, failure matrix, security, operations, backup, retention, and open design decisions. CAR16 result PASS WITH OPEN GATES; author documentation review only. No topology or numeric durability guarantee selected. No tests, fault injection, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
+
+
+## 2026-12-19 — Durable Receipt Ledger Decision Record 0.1.0 / CAR17
+
+Created `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md` and `memory/AUDITS/2026-12-19-durable-receipt-ledger-decision-record-cross-audit.md` on the private working branch. The 376-line record decomposes all 12 DRL decisions into candidates, criteria, risks, evidence, dependencies, and owner disposition rules. CAR17 PASS WITH OPEN GATES; author cross-review only. All decisions remain OPEN and no technology or policy selected. No tests, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
