@@ -20,3 +20,7 @@ Worker-reported resource use and runtime identity are claims, not attestation. C
 See [result-manifest.schema.json](../schemas/result-manifest.schema.json). Reject or quarantine mismatched task/attempt/lease/grant IDs, grant digest mismatch, stale/replayed leases, unsafe paths, unexpected files, digest/size mismatch, excessive output, unsupported media, and policy violations.
 
 The shared protocol remains proposed and not frozen. See [PDR-001](../protocol/PDR-001-TASK-GRANT.md).
+
+## Test vectors
+
+See [synthetic contract vectors](../test-vectors/contract-test-vectors.json) and [their scope notes](../test-vectors/README.md). These do not validate actual transferred bytes, lease state, or cryptographic signatures.
