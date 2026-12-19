@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://forgeblueai.github.io/forgeblue-compute/schemas/result-manifest.schema.json",
+  "$id": "urn:forgeblue:compute:result-manifest:0.1.0",
   "title": "ForgeBlue Result Manifest (draft)",
   "description": "Worker-supplied claims. Controller must independently validate grant binding, state, files, digests, and policy. Draft, not frozen.",
   "type": "object",
