@@ -128,3 +128,6 @@ Added public-safe proposed Pilot materials: `docs/pilots/data-analysis/README.md
 
 Pilot selection: GENERAL / PUBLIC / STANDARD. WDI is a candidate only; dataset-specific licensing, privacy and approval remain open. PUBLIC_DERIVED eligibility has not been granted for public-worker dispatch; public availability is not authorization. Task/result profiles supplement but do not modify canonical schemas or protocol semantics. No dataset was downloaded, no analysis/tests/runtime were run, and no workflow/runner/dispatch/credentials/infrastructure/merge/main change was made.
 
+## WDI candidate slice — 2026-12-20
+
+Added `examples/public-datasets/world-bank-wdi/CANDIDATE-SLICE-0.1.0.md` (CWP-WDI-SLICE-0.1.0), updated the candidate README and manifest with proposed geography/indicator/year scope, and recorded CAR23 at `memory/AUDITS/2026-12-20-wdi-candidate-and-eligibility-cross-audit.md` (CWP-CAR23-2026-12-20-001). The manifest remains CANDIDATE_NOT_APPROVED, PUBLIC_DERIVED, dispatch_eligible=false, with no artifact digest. Third-party rights and coverage are unverified. No data download, analysis, tests, runtime, workflow, runner, dispatch, infrastructure, main change, or merge.
