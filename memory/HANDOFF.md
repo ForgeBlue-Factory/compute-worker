@@ -129,3 +129,11 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Cross-audit: `memory/AUDITS/2026-12-19-odr-002-decision-analysis-cross-audit.md` (CWP-CAR13-2026-12-19-001).
 - The analysis compares durable receipt + quarantine + deferred disposition; quarantine without authoritative receipt-time status; and explicit conservative terminalization. It distinguishes replay reservation from Lease consumption and enumerates recovery, expiry, revocation, crash, duplicate/conflict, artifact, and response semantics.
 - No option is selected. ODR-002 remains OPEN. Obtain explicit owner choice or DEFER with named evidence. ODR-003..006 and Lease A/B remain open. No normative protocol or implementation changes.
+
+
+## Latest owner decision — ODR-002 Alternative A (2026-12-19)
+
+- Selected conditionally: durable receipt evidence + quarantine + deferred disposition for TIME_UNSAFE submissions.
+- Do not classify timeliness or mutate/terminalize Lease at unsafe-time ingress. Preserve original clock evidence and reconcile after recovery using that evidence, not recovery time.
+- Replay reservation is separate from Lease consumption. CPR Lease terminalization Option A/B remains independently OPEN.
+- Review: `memory/AUDITS/2026-12-19-odr-002-owner-decision-recording-review.md` (CAR14). Durability, recovery, idempotency, revocation/deadline precedence, retention, and response semantics remain gates. No implementation/tests or runtime authorization.
