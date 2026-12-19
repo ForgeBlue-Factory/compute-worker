@@ -80,3 +80,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.4-review.md` (CWP-CAR7-2026-12-19-001): four CAR6 design gaps addressed at proposal level; two gates remain OPEN (HIGH trusted-clock assurance; MEDIUM owner Lease terminalization choice).
 - JCS registry format, online activation/revocation, atomic submission/outbox/quarantine, and declarative adapter are specified but not implemented or executable-tested. Existing PDR/schemas/vectors unchanged.
 - NO-GO for protocol acceptance, schema freeze, and worker implementation. No runtime/workflow/runner/dispatch/credential/key/Vault/relay/infra/production/settings/merge work.
+
+
+## Controller time assurance profile 0.1.0 — 2026-12-19
+
+- Added `contracts/protocol/CONTROLLER-TIME-ASSURANCE-PROFILE-0.1.0.md` (CWP-TAP-0.1.0), PROPOSED — NOT FROZEN. It decomposes the trusted-controller-clock gate into source independence, authenticated synchronization, uncertainty budgeting, UTC/monotonic correlation, conservative deadline intervals, discontinuity handling, monitoring, recovery, and deployment evidence requirements.
+- Added `memory/AUDITS/2026-12-19-controller-time-assurance-profile-review.md` (CWP-CAR8-2026-12-19-001), an author adversarial review. Five findings remain OPEN: source independence/selection (HIGH), measured uncertainty budget (HIGH), executable UTC/monotonic recovery (MEDIUM), coordinated adoption of interval deadline semantics (MEDIUM), and time degradation during ACTIVE attempts (MEDIUM).
+- This is requirements decomposition only. No time source, NTS client, clock, monitoring, infrastructure, or runtime was configured or tested. No numeric uncertainty, source count, polling interval, holdover duration, or provider was selected.
+- CPR 0.1.4, PDR, schemas, and vectors remain unchanged. Trusted-time deployment gate remains OPEN; NO-GO for protocol freeze and time-sensitive execution. Lease terminalization Option A/B remains a separate explicit owner decision.
