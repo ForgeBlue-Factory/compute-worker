@@ -39,3 +39,12 @@ Report: `memory/AUDITS/2026-12-19-canonical-protocol-cross-audit.md` (CWP-CAR3-2
 The audit cross-checked RFC 7515, JSON Schema 2020-12 format behavior, and RFC 3339. It was an adversarial author review, not independent assurance. No schema/PDR/vector changes or runtime tests were performed. The prior nine CWP-AR2 findings remain OPEN. NO-GO for schema freeze and implementation.
 
 Next step: resolve the shared parity matrix, exact digest/resource JSON shapes, expiry-versus-result-delivery rules, and status/artifact decision table. Then prepare one coordinated versioned protocol/PDR/schema/vector revision for explicit review. Independent review and separate implementation authorization remain required.
+
+## Latest stage: public canonical protocol resolution 0.1.1
+
+Resolution: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md (CWP-CPR-0.1.1), PROPOSED — NOT FROZEN.
+Audit: memory/AUDITS/2026-12-19-canonical-protocol-resolution-audit.md (CWP-CAR4-2026-12-19-001).
+
+The resolution adds public/shared parity boundaries, illustrative wire shapes, digest objects, resource migration and destination-set semantics, separate start/execution/expiry/result-receipt deadlines, worker-visible lease/result behavior, artifact preflight, and coordinated migration. Four CAR4 findings remain OPEN (2 HIGH, 2 MEDIUM). CAR3 and AR2 findings remain open.
+
+Next: resolve deadline source/binding, digest encoding/order, resource applicability/destination identity, and status-dependent result field constraints. Then prepare a coordinated PDR/schema/docs/vector migration proposal for explicit review. No schema freeze or worker implementation.
