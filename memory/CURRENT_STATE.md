@@ -149,3 +149,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Core invariants: durable authenticated receipt before acknowledgement; quarantine; no deadline classification and no Lease terminalization during TIME_UNSAFE; recovery uses original receipt/time evidence; replay reservation remains separate from Lease; no promotion before accepted disposition and validation.
 - Private/public documents are 243 lines each and normalized text parity verified. Status PROPOSED — NOT FROZEN; criteria and tests are not executed.
 - CPR Lease terminalization Option A/B remains OPEN. No protocol/schema/vector/PDR/CPR/TAP/RRB/runtime/workflow/credential/infrastructure/production/main changes; no tests or merge.
+
+
+## Durable Receipt Ledger Design 0.1.0 — 2026-12-19
+
+- Added `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md` (CWP-DRLD-0.1.0), a 276-line architecture-neutral proposal covering append-before-ACK, exact-byte binding, receipt identity/idempotency, ACK semantics, topology candidates, split-brain/failover, cross-store recovery, a 21-row failure matrix, security, operations, backup/retention, and proof gates.
+- Added CAR16 cross-audit at `memory/AUDITS/2026-12-19-durable-receipt-ledger-design-cross-audit.md` (CWP-CAR16-2026-12-19-001). Result: PASS WITH OPEN GATES; author text review only, not independent assurance.
+- Private/public design documents each contain 276 lines; normalized text parity verified (repository-specific ID/scope normalized). No storage engine/topology/quorum/RPO/ACK wire contract selected.
+- ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization A/B remains independently OPEN. No protocol/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no tests, merge, or implementation authorization.
