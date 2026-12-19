@@ -23,3 +23,6 @@ Public audit reports must not reveal private control-plane implementation detail
 - 2026-12-19 — Controller time assurance profile author adversarial review (CWP-CAR8-2026-12-19-001): five OPEN findings (2 HIGH, 3 MEDIUM); requirements decomposition only, no deployment evidence or implementation authorization.
 
 - 2026-12-19 — Controller time assurance cross-audit (CWP-CAR9-2026-12-19-001): public/private profile text parity PASS; three OPEN findings (1 HIGH, 2 MEDIUM) on receipt timestamp boundary, time-unsafe Lease disposition, and ACTIVE-attempt degradation behavior. No implementation authorization.
+
+
+- `2026-12-19-result-receipt-boundary-cross-audit.md` — CAR10 review of Result Receipt Boundary Specification 0.1.0; receipt model, TIME_UNSAFE disposition, interval boundary, ACTIVE-attempt behavior, recovery, and parity gates remain open.
