@@ -1,6 +1,7 @@
 # ODR-001 Owner Decision Recording Review
 
-- Audit ID: CWP-CAR12-2026-12-19-001 / CWP-CAR12-2026-12-19-001 (repository-specific)
+- Audit ID: CWP-CAR12-2026-12-19-001
+- Cross-repository counterpart: FBC-CAR12-2026-12-19-001
 - Date: 2026-12-19
 - Scope: recording the owner's explicit selection of Result Receipt Boundary Model A in the private control-plane and public worker decision briefs.
 - Review type: documentation consistency and scope review; not independent assurance or implementation validation.
