@@ -24,3 +24,8 @@
 
 - Added proposed public Canonical Protocol Resolution 0.1.2 (CWP-CPR-0.1.2), resolving CAR4 at proposal level with mandatory signed deadlines; SHA-256/lowercase-hex digest profile and deterministic input ordering; explicit resource applicability and canonical TCP endpoint tuples; Result status truth table and separate controller disposition.
 - Added CWP-CAR5-2026-12-19-001 public-safe author adversarial review. CAR4 is resolved at proposal level only; five new validation/design findings remain OPEN. No schema/PDR/vector changes or executable tests.
+
+
+- Added proposed public Canonical Protocol Resolution 0.1.3 (CWP-CPR-0.1.3): fixed whole-second UTC lexical timestamps; bound Grant interpretation to immutable registry snapshot and entry digests; selected NETWORK_NONE_V1 as the initial fail-closed profile; separated PROCESS_V1 and NON_PROCESS_V1 outcome contracts; and specified authenticated attempt-bound Lease terminalization.
+- Added CWP-CAR6-2026-12-19-001 public-safe author adversarial review. One HIGH and four MEDIUM findings remain OPEN: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotent Lease transition/quarantine, and closed outcome-adapter contract.
+- CAR5-002 is conservatively addressed for the initial no-egress profile; CAR5-001 remains partially open; CAR5-004 remains subject to owner acceptance. No PDR/schema/vector changes or executable validation. No runtime, workflow, runner, dispatch, key, secret, Vault, relay, infrastructure, production, or merge operation.
