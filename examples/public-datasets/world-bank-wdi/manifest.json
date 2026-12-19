@@ -53,7 +53,7 @@
       },
       {
         "code": "MNA",
-        "name": "Middle East & North Africa"
+        "name": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
       },
       {
         "code": "NAC",
@@ -71,7 +71,7 @@
     "start_year": 2000,
     "end_year": 2020,
     "release_or_retrieval_date": null,
-    "note": "Proposed scope only; indicator/geography coverage and metadata must be verified before approval."
+    "note": "Candidate scope only. Coverage was measured for four source-2 indicators; EN.ATM.CO2E.PC remains unresolved through the tested Indicators API route. MNA's official aggregate definition is broader than the former shorthand label."
   },
   "license": {
     "status": "UNVERIFIED",
@@ -91,13 +91,16 @@
   "public_worker_dispatch_eligible": false,
   "blockers": [
     "Exact WDI snapshot/retrieval date and artifact are not selected",
-    "Indicator and aggregate coverage must be verified for the proposed 2000-2020 window",
     "Privacy/security review is incomplete",
     "Conditional WDI-ELIG-001 policy pathway is not effective; dataset-specific approval is absent",
     "No dataset artifact has been downloaded or digest-pinned",
     "Coverage/missingness across the proposed 5 x 8 x 21 cells has not been measured",
     "Public/third-party worker transfer is not authorized; intended execution boundary is owner-controlled machines",
-    "Attribution and exact retrieval-time metadata/license evidence must be retained with any future artifact"
+    "Attribution and exact retrieval-time metadata/license evidence must be retained with any future artifact",
+    "EN.ATM.CO2E.PC is listed under archived source 57; tested Indicators API data query returned error 175 (indicator not found / may have been deleted or archived); exact archive retrieval route and coverage remain unresolved",
+    "Owner confirmation required: MNA means Middle East, North Africa, Afghanistan & Pakistan (excluding high income), not simply Middle East & North Africa",
+    "Four source-2 indicators returned 168/168 non-null observations each for 8 aggregates × 21 years; this does not establish underlying country-level completeness or methodological quality",
+    "Exact snapshot/retrieval parameters and retained raw artifact bytes are not pinned"
   ],
   "candidate_scope_revision": "0.1.1",
   "owner_decision": {
@@ -155,6 +158,73 @@
       }
     ],
     "coverage_verified": false,
-    "artifact_pinned": false
+    "artifact_pinned": false,
+    "coverage_assessment_document": "docs/pilots/data-analysis/WDI-COVERAGE-AND-MISSINGNESS-ASSESSMENT-0.1.0.md"
+  },
+  "coverage_assessment": {
+    "reviewed_at": "2026-12-20",
+    "wdi_source_2_lastupdated": "2026-12-16",
+    "window": "2000-2020 inclusive",
+    "geographies": [
+      "WLD",
+      "EAS",
+      "ECS",
+      "LCN",
+      "MNA",
+      "NAC",
+      "SAS",
+      "SSF"
+    ],
+    "expected_cells_per_indicator": 168,
+    "results": [
+      {
+        "code": "SP.POP.TOTL",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "NY.GDP.PCAP.KD",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "SP.DYN.LE00.IN",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "SL.UEM.TOTL.ZS",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "EN.ATM.CO2E.PC",
+        "source_id": 57,
+        "rows": null,
+        "nonnull": null,
+        "nulls": null,
+        "coverage_percent": null,
+        "status": "UNRESOLVED_ARCHIVED_API_ERROR_175"
+      }
+    ],
+    "combined_source_2_rows": 672,
+    "full_candidate_coverage_verified": false,
+    "note": "Non-null aggregate API rows do not prove country-level completeness, direct measurement, or methodological quality."
   }
 }
