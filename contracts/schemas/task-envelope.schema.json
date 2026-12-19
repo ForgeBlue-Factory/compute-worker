@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://forgeblueai.github.io/forgeblue-compute/schemas/task-envelope.schema.json",
+  "$id": "urn:forgeblue:compute:task-envelope:0.1.0",
   "title": "ForgeBlue Task Envelope (draft)",
   "description": "Descriptive task input only. It is not an execution authorization. Draft, not frozen.",
   "type": "object",
