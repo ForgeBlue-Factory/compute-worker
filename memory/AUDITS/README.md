@@ -26,3 +26,6 @@ Public audit reports must not reveal private control-plane implementation detail
 
 
 - `2026-12-19-result-receipt-boundary-cross-audit.md` — CAR10 review of Result Receipt Boundary Specification 0.1.0; receipt model, TIME_UNSAFE disposition, interval boundary, ACTIVE-attempt behavior, recovery, and parity gates remain open.
+
+
+- `2026-12-19-result-receipt-owner-decision-brief-review.md` — CAR11 review of ODR-001..006; all owner decisions remain OPEN and advisory recommendations are not accepted.
