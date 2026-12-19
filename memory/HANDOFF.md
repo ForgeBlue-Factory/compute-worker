@@ -10,25 +10,22 @@ Draft PR: https://github.com/ForgeBlue-Factory/compute-worker/pull/1
 1. Public worker architecture and security baseline.
 2. Task-envelope and result-manifest contract drafts.
 3. Public-safe project memory and initial audit.
-4. Initial public contract compatibility audit.
-5. Proposed protocol decision record contracts/protocol/PDR-001-TASK-GRANT.md; W-005 remains PROPOSED.
-6. Draft Task, Execution Grant, and Result JSON Schemas and synthetic vectors.
-7. Adversarial second-pass review: memory/AUDITS/2026-12-19-adversarial-contract-review.md.
+4. Proposed PDR-001, draft Task/Execution Grant/Result schemas, and synthetic vectors.
+5. Adversarial second-pass review: memory/AUDITS/2026-12-19-adversarial-contract-review.md.
+6. Public canonical protocol proposal: contracts/protocol/PROTOCOL-CANONICAL-SPECIFICATION-0.1.0.md (CWP-CPS-0.1.0).
 
 ## Current gate
 
-**NO-GO for runtime implementation or production execution.** Nine second-pass findings remain OPEN. The schemas are not ready to freeze. Main blockers include relative $ref resolution from URN, unclear JWS claims/transport representation, field drift from PDR-001, incomplete resource ceilings, weak timestamp validation, and undefined digest preimages.
+**NO-GO for runtime implementation or production execution.** Nine second-pass findings remain OPEN. CWP-CPS-0.1.0 is a proposal, not acceptance. It aligns shared field vocabulary and proposes claims/JWS separation, digest rules, schema resolution, UTC/time rules, resource ceilings, task registry, lease/result/artifact semantics, and machine-readable vectors.
 
-This report is an adversarial author review, not independent third-party assurance. No Draft 2020-12 validator, cryptographic verification, runtime, replay-state, sandbox, or artifact-transfer test has been executed. PDR-001 and W-005 remain PROPOSED; schemas/vectors remain DRAFT / NOT FROZEN.
+The review was adversarial author review, not independent third-party assurance. No Draft 2020-12 validator, cryptographic verification, runtime, replay-state, sandbox, or artifact-transfer test has been executed. PDR-001, W-005, and CWP-CPS-0.1.0 remain PROPOSED; schemas/vectors remain DRAFT / NOT FROZEN.
 
-## Next documentation-only actions
+## Next actions
 
-1. Align a normative field dictionary and compatibility matrix with the private control plane.
-2. Resolve JWS payload/transport and exact digest rules.
-3. Select a portable schema-reference strategy and strict UTC validation.
-4. Define resource dimensions and hard policy maxima.
-5. Make the test vectors executable and layered by parser/schema/crypto/state/policy/artifact validation.
-6. Request separate authorization before any runtime or infrastructure work.
+1. Review the shared field dictionary and proposed transport model.
+2. Decide JOSE profile, digest preimages, schema resource strategy, time parser profile, resource maxima, task registry, lease state machine, and artifact policy.
+3. Only after accepted coordinated revision, update PDR, schemas, contract docs, and vectors together.
+4. Obtain independent review and separate authorization before runtime work.
 
 ## Constraints
 
