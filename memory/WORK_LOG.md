@@ -21,3 +21,6 @@
 - Added proposed public Canonical Worker Protocol Resolution 0.1.1 at contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md (CWP-CPR-0.1.1), including parity matrix, illustrative wire JSON, digest objects, resource migration/set semantics, time deadlines, worker-visible lease/result tables, artifact preflight, and coordinated migration.
 - Added CWP-CAR4-2026-12-19-001 author audit. Four findings remain OPEN (2 HIGH, 2 MEDIUM); proposal does not close CAR3/AR2 findings.
 - Updated public-safe repository memory, handoff, audit register, and Draft PR description. Existing PDR/schema/vector files unchanged; no executable validation or runtime test performed.
+
+- Added proposed public Canonical Protocol Resolution 0.1.2 (CWP-CPR-0.1.2), resolving CAR4 at proposal level with mandatory signed deadlines; SHA-256/lowercase-hex digest profile and deterministic input ordering; explicit resource applicability and canonical TCP endpoint tuples; Result status truth table and separate controller disposition.
+- Added CWP-CAR5-2026-12-19-001 public-safe author adversarial review. CAR4 is resolved at proposal level only; five new validation/design findings remain OPEN. No schema/PDR/vector changes or executable tests.
