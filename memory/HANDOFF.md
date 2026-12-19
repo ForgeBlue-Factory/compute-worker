@@ -199,3 +199,9 @@ CWP-CAR21-2026-12-20-001: PASS WITH OPEN GATES for documentation completeness, t
 Public worker contract and examples are recorded on the existing documentation branch. The Pilot is GENERAL / PUBLIC / STANDARD. WDI remains a candidate only. Do not dispatch PUBLIC_DERIVED data until dataset-specific legal/privacy review and an explicit owner-approved eligibility policy decision exist. All Pilot documents are proposed and not frozen; no execution is authorized.
 
 Next: owner review the public-derived eligibility gate and exact dataset/indicator selection; then cross-review the task/result profile and acceptance criteria. Any local prototype or public execution requires separate explicit authorization.
+
+## WDI candidate slice — 2026-12-20
+
+Added `examples/public-datasets/world-bank-wdi/CANDIDATE-SLICE-0.1.0.md` (CWP-WDI-SLICE-0.1.0), updated the candidate README and manifest with proposed geography/indicator/year scope, and recorded CAR23 at `memory/AUDITS/2026-12-20-wdi-candidate-and-eligibility-cross-audit.md` (CWP-CAR23-2026-12-20-001). The manifest remains CANDIDATE_NOT_APPROVED, PUBLIC_DERIVED, dispatch_eligible=false, with no artifact digest. Third-party rights and coverage are unverified. No data download, analysis, tests, runtime, workflow, runner, dispatch, infrastructure, main change, or merge.
+
+Next required owner input: decide WDI-ELIG-001 and WDI-DATA-001 independently. No policy change or execution is implied. After owner disposition, update the relevant policy/specification only with explicit authorization, complete per-series license/privacy/coverage evidence, and keep public dispatch blocked until all gates close.
