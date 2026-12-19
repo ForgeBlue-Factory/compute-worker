@@ -1,0 +1,37 @@
+{
+  "manifest_version": "0.1.0",
+  "status": "CANDIDATE_NOT_APPROVED",
+  "source": {
+    "publisher": "World Bank",
+    "dataset": "World Development Indicators",
+    "catalog_url": "https://databank.worldbank.org/source/world-development-indicators"
+  },
+  "selection": {
+    "indicators": [],
+    "geographies": [],
+    "start_year": null,
+    "end_year": null,
+    "release_or_retrieval_date": null
+  },
+  "license": {
+    "status": "UNVERIFIED",
+    "license_name": null,
+    "evidence_url": null,
+    "third_party_exceptions_reviewed": false,
+    "attribution_text": null
+  },
+  "artifact": {
+    "filename": null,
+    "media_type": null,
+    "size_bytes": null,
+    "sha256": null
+  },
+  "classification": "PUBLIC_DERIVED",
+  "public_worker_dispatch_eligible": false,
+  "blockers": [
+    "Exact dataset and indicator selection is open",
+    "Dataset-specific license and third-party terms are unverified",
+    "Privacy/security review is incomplete",
+    "Owner approval of PUBLIC_DERIVED public-worker eligibility is absent"
+  ]
+}
