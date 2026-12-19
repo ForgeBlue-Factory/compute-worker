@@ -76,4 +76,4 @@ Owner explicitly selected Alternative A conditionally: durably preserve authenti
 
 ## ODR-002 Requirements & Acceptance Criteria — 2026-12-19
 
-Created `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md` and CAR15 cross-audit. The proposal defines 20 functional requirements, 10 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios. Private/public documents each contain 243 lines; normalized text parity verified. No tests were run. No normative protocol/schema/vector or executable changes; ODR-002 remains conditional and CPR Lease A/B remains open.
+Created `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md` and CAR15 cross-audit. The proposal defines 20 functional requirements, 11 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios. Private/public documents each contain 243 lines; normalized text parity verified. No tests were run. No normative protocol/schema/vector or executable changes; ODR-002 remains conditional and CPR Lease A/B remains open.
