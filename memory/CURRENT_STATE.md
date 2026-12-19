@@ -8,7 +8,9 @@ Last updated: 2026-12-19
 - Bootstrap commit on main: f06d86e775557d07648dca68e1a65c56ff5d65ac.
 - Working branch: docs/public-worker-foundation.
 - Draft PR: https://github.com/ForgeBlue-Factory/compute-worker/pull/1
-- Public contract audit commit: f65f2cd562099efd9db59199944bcf0fa24a62bc.
+- Public contract audit: memory/AUDITS/2026-12-19-contract-compatibility-audit.md.
+- Proposed public protocol decision: contracts/protocol/PDR-001-TASK-GRANT.md.
+- Decision W-005 is PROPOSED, not accepted.
 - This branch contains public-safe documentation, contract requirements, memory, and audits only.
 
 ## Scope
@@ -24,12 +26,13 @@ Public worker interface, documentation, synthetic examples, and versioned task/r
 - Unknown or unsupported task types must be rejected.
 - Task envelopes are descriptive data, not authorization proofs.
 - A separately verifiable, least-privilege execution grant and one-attempt lease are required before runtime implementation.
+- task_id remains stable across retries; attempt_id and lease_id are unique per attempt.
+- Candidate JWS Compact + EdDSA/Ed25519 profile is under review only; no cryptographic profile or wire schema is frozen.
 - Worker-supplied identity and provenance are claims unless independently verified.
-- Public contract compatibility audit: memory/AUDITS/2026-12-19-contract-compatibility-audit.md.
 
 ## Open gates
 
-Execution-grant verification, key lifecycle, anti-replay, identifier semantics, lease binding, independent provenance, resource enforcement, artifact validation, canonicalization, and time semantics remain unresolved. The wire schema is not frozen.
+Independent cryptographic review, key lifecycle, strict parsing, anti-replay, lease binding, independent provenance, resource enforcement, artifact validation, canonicalization, and time semantics remain unresolved. PDR-001 and W-005 are PROPOSED.
 
 ## Not implemented or verified
 
