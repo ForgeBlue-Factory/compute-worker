@@ -16,7 +16,7 @@ https://databank.worldbank.org/source/world-development-indicators
 
 ## Licensing and provenance
 
-Do not assume every item exposed through the WDI catalog has identical licensing. The World Bank's CC BY 4.0 default applies to World Bank-produced open datasets, while third-party indicators may have additional or different terms. All five candidate indicators remain RIGHTS_REVIEW_REQUIRED until exact source-specific rights and attribution evidence is captured.
+Do not assume every item exposed through the WDI catalog has identical licensing. The current WDI metadata source map lists four candidate indicators as CC BY 4.0 and EN.ATM.CO2E.PC as CC BY-NC 4.0. This is compatible at the metadata level with the owner's personal non-commercial test scope if attribution and the CO2 non-commercial restriction are respected. Dataset/artifact approval remains pending until an exact snapshot, source bytes, attribution package and digest are captured. Public/third-party worker transfer remains unauthorized.
 
 See the private review only through the private Control Plane repository. Public-facing evidence must not expose private repository paths or internal details.
 
