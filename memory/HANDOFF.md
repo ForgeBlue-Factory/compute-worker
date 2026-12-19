@@ -90,3 +90,10 @@ Next: obtain explicit owner decision on Lease terminalization; specify and indep
 - Added `memory/AUDITS/2026-12-19-controller-time-assurance-profile-review.md` (CWP-CAR8-2026-12-19-001), an author adversarial review. Five findings remain OPEN: source independence/selection (HIGH), measured uncertainty budget (HIGH), executable UTC/monotonic recovery (MEDIUM), coordinated adoption of interval deadline semantics (MEDIUM), and time degradation during ACTIVE attempts (MEDIUM).
 - This is requirements decomposition only. No time source, NTS client, clock, monitoring, infrastructure, or runtime was configured or tested. No numeric uncertainty, source count, polling interval, holdover duration, or provider was selected.
 - CPR 0.1.4, PDR, schemas, and vectors remain unchanged. Trusted-time deployment gate remains OPEN; NO-GO for protocol freeze and time-sensitive execution. Lease terminalization Option A/B remains a separate explicit owner decision.
+
+
+## Next handoff — controller time assurance cross-audit
+
+Latest stage: CAR9 cross-audit completed on the two working branches. Profile parity is verified at text level (148 lines; no substantive diffs after ID/header normalization); public profile scan found no obvious private markers.
+
+New open gates: (1) define exact authoritative result-receipt timestamp capture point and queue/transaction deadline race; (2) define atomic time-unsafe submission disposition without assuming Lease terminalization Option A/B; (3) define worker-visible behavior for ACTIVE attempts during time degradation. CAR8-001..005 remain open. No schema/PDR/vector changes or runtime tests. Continue only with documentation-level analysis until owner choices and evidence gates are satisfied.
