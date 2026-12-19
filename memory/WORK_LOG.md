@@ -12,3 +12,8 @@
 - Added `contracts/protocol/PROTOCOL-CANONICAL-SPECIFICATION-0.1.0.md` (CWP-CPS-0.1.0), PROPOSED — NOT FROZEN. It defines the public shared field dictionary, claims/JWS separation, digest preimages, local schema references, UTC/time semantics, resource model, task registry, lease/result/artifact requirements, layered machine-readable vectors, and compatibility boundaries.
 - JOSE profile, numeric limits, TTL/skew, schema namespace, state machine, and artifact specifics remain open. No schema, vector, or PDR was changed; no runtime or validator test was run.
 - No worker runtime, workflow, runner, dispatch, secret, Vault, relay, or infrastructure was created.
+
+- Completed cross-audit of public/private canonical protocol proposals and current public draft contracts; report: `memory/AUDITS/2026-12-19-canonical-protocol-cross-audit.md` (CWP-CAR3-2026-12-19-001).
+- Recorded six additional OPEN findings (4 HIGH, 2 MEDIUM): shared-contract parity, expiry/result-delivery timing, digest JSON shape, resource unit/name migration and destination set semantics, result-status/artifact parity, and proposal-to-current-schema mismatch.
+- Cross-checked RFC 7515, JSON Schema 2020-12 format vocabulary, and RFC 3339. No schema validator or runtime tests were run.
+- No PDR, schema, vector, worker, workflow, or infrastructure changes. Prior nine second-pass findings remain OPEN.
