@@ -157,3 +157,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added CAR16 cross-audit at `memory/AUDITS/2026-12-19-durable-receipt-ledger-design-cross-audit.md` (CWP-CAR16-2026-12-19-001). Result: PASS WITH OPEN GATES; author text review only, not independent assurance.
 - Private/public design documents each contain 276 lines; normalized text parity verified (repository-specific ID/scope normalized). No storage engine/topology/quorum/RPO/ACK wire contract selected.
 - ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization A/B remains independently OPEN. No protocol/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no tests, merge, or implementation authorization.
+
+
+## Durable Receipt Ledger Decision Record 0.1.0 / CAR17 — 2026-12-19
+
+- Added `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md` (CWP-DRL-DR-0.1.0), a 376-line decision register covering DRL-DEC-001..012. It defines candidate options, criteria, trade-offs, required evidence, dependencies, and owner disposition process.
+- Added `memory/AUDITS/2026-12-19-durable-receipt-ledger-decision-record-cross-audit.md` (CWP-CAR17-2026-12-19-001). Result PASS WITH OPEN GATES; author documentation cross-review only.
+- Public/private decision records each contain 376 lines; normalized text parity verified. All 12 decisions remain OPEN; no topology, RPO, replication mode, identity/fingerprint scheme, ACK contract, or retention policy selected.
+- ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization A/B remains independently OPEN. No tests, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
