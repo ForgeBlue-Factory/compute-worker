@@ -21,7 +21,7 @@
 | CAR16-009 | Least privilege and public boundary | PASS | Public Worker is not granted ledger or private storage authority. |
 | CAR16-010 | Privacy, retention, and auditability | PASS WITH OPEN GATES | Risks and decisions identified; retention periods and legal requirements remain open. |
 | CAR16-011 | No accidental normative/implementation change | PASS | No protocol, schema, vector, runtime, workflow, credential, infrastructure, or production change. |
-| CAR16-012 | Public/private parity | PENDING | Must compare paired documents after creation and normalization. |
+| CAR16-012 | Public/private parity | PASS | Both paired design documents contain 276 lines; normalized text is identical after repository-specific document ID and scope normalization. |
 | CAR16-013 | Independent evidence | OPEN | No fault-injection, restore rehearsal, security review, or independent assurance performed. |
 
 ## Findings and gates
