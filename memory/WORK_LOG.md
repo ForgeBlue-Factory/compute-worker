@@ -57,3 +57,11 @@ Created the proposed Result Receipt Boundary Specification 0.1.0 and CAR10 cross
 ## 2026-12-19 — Receipt boundary owner decision brief
 
 Created CWP-ODR-0.1.0 and CWP-CAR11-2026-12-19-001 on the public working branch. Six decisions remain OPEN; recommendations are advisory only. Lease A/B remains separate. No protocol, schema, vector, worker/runtime, workflow, credential, infrastructure, production, settings, or main change.
+
+
+## ODR-001 owner decision — 2026-12-19
+
+- Owner selected Model A: durable authenticated-ingress receipt ledger, conditionally.
+- Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
+- ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
+- No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
