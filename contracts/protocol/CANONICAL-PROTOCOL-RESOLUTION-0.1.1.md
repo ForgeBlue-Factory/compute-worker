@@ -107,6 +107,9 @@ Values are arbitrary examples, not recommendations. A task envelope never grants
   "issued_at": "2026-12-19T12:00:00Z",
   "not_before": "2026-12-19T12:00:00Z",
   "expires_at": "2026-12-19T12:05:00Z",
+  "start_deadline": "2026-12-19T12:01:00Z",
+  "execution_deadline": "2026-12-19T12:04:00Z",
+  "result_submit_deadline": "2026-12-19T12:10:00Z",
   "nonce": "NONCE_VALUE_TBD",
   "policy_version": "policy.example.v1",
   "classification_decision_id": "classification_decision_example"
