@@ -30,3 +30,12 @@ The review was adversarial author review, not independent third-party assurance.
 ## Constraints
 
 No worker runtime, Actions workflow, runner, dispatch, credential, Vault, relay, or infrastructure. No private control-plane internals or confidential operational evidence in this public repository. Runtime/infrastructure work requires separate explicit authorization.
+
+
+## Latest audit: canonical protocol cross-audit
+
+Report: `memory/AUDITS/2026-12-19-canonical-protocol-cross-audit.md` (CWP-CAR3-2026-12-19-001). Six additional findings (4 HIGH, 2 MEDIUM) remain OPEN. They cover public/private contract parity, expiry versus delayed result receipt, exact digest JSON shapes, resource field/unit migration, result-status/artifact parity, and the still-unresolved mismatch between proposed claims/JWS transport and current public schemas.
+
+The audit cross-checked RFC 7515, JSON Schema 2020-12 format behavior, and RFC 3339. It was an adversarial author review, not independent assurance. No schema/PDR/vector changes or runtime tests were performed. The prior nine CWP-AR2 findings remain OPEN. NO-GO for schema freeze and implementation.
+
+Next step: resolve the shared parity matrix, exact digest/resource JSON shapes, expiry-versus-result-delivery rules, and status/artifact decision table. Then prepare one coordinated versioned protocol/PDR/schema/vector revision for explicit review. Independent review and separate implementation authorization remain required.
