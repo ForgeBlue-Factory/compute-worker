@@ -17,3 +17,7 @@
 - Recorded six additional OPEN findings (4 HIGH, 2 MEDIUM): shared-contract parity, expiry/result-delivery timing, digest JSON shape, resource unit/name migration and destination set semantics, result-status/artifact parity, and proposal-to-current-schema mismatch.
 - Cross-checked RFC 7515, JSON Schema 2020-12 format vocabulary, and RFC 3339. No schema validator or runtime tests were run.
 - No PDR, schema, vector, worker, workflow, or infrastructure changes. Prior nine second-pass findings remain OPEN.
+
+- Added proposed public Canonical Worker Protocol Resolution 0.1.1 at contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md (CWP-CPR-0.1.1), including parity matrix, illustrative wire JSON, digest objects, resource migration/set semantics, time deadlines, worker-visible lease/result tables, artifact preflight, and coordinated migration.
+- Added CWP-CAR4-2026-12-19-001 author audit. Four findings remain OPEN (2 HIGH, 2 MEDIUM); proposal does not close CAR3/AR2 findings.
+- Updated public-safe repository memory, handoff, audit register, and Draft PR description. Existing PDR/schema/vector files unchanged; no executable validation or runtime test performed.
