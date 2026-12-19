@@ -1,7 +1,7 @@
 # ODR-002 Decision Analysis — TIME_UNSAFE Result Submission 0.1.0
 
 - Document ID: CWP-ODR2-DA-0.1.0
-- Status: DECISION SUPPORT — NO OWNER OPTION SELECTED
+- Status: OWNER-SELECTED — CONDITIONAL (ALTERNATIVE A); DECISION SUPPORT DOCUMENT
 - Date: 2026-12-19
 - Scope: Public worker shared-contract decision support
 - Related: ODR-001 / Model A; RRB-002; CPR 0.1.4; TAP 0.1.0; PDR-001
@@ -92,7 +92,7 @@ Costs and risks:
 - Risks conflating receipt evidence with result acceptance.
 - Requires explicit owner risk acceptance and a precise relationship to CPR Lease A/B; it cannot be inferred.
 
-No alternative is selected by this document.
+The owner selected Alternative A on 2026-12-19. See the owner decision record below. The selection remains conditional on the proof gates; this document remains non-normative.
 
 ## 5. Critical distinction: replay reservation is not Lease consumption
 
@@ -168,24 +168,19 @@ These are proposed test cases, not executed tests.
 
 ## 10. Explicit owner response required
 
-Choose one:
-- ACCEPT Alternative A — durable evidence, quarantine, deferred disposition.
-- SELECT Alternative B — quarantine without authoritative receipt-time status; retry semantics required.
-- SELECT Alternative C — explicit conservative terminalization/consumption; identify accepted availability/DoS risk and Lease interaction.
-- DEFER — name the evidence required and the owner/party responsible for producing it.
-- REJECT — provide rationale and a replacement policy.
-
-The decision record must also specify:
-- Whether authenticated TIME_UNSAFE ingress is durably receipted.
-- Whether a separate replay reservation is permitted while Lease remains unchanged.
-- What response the Worker receives.
-- How deadline expiry and revocation during recovery are handled.
-- What happens when original time evidence remains unbounded.
-- How long pending receipts/quarantine are retained.
-- Whether operator adjudication is permitted and under what authority.
-
-Silence, continued work, or selecting ODR-001 is not approval.
+The owner selected Alternative A. Its policy intent is recorded below; detailed worker response, recovery precedence, reservation lifecycle, and retention remain specification/evidence gates.
 
 ## 11. No-change boundary
 
-This analysis does not modify PDR-001, CPR 0.1.4, TAP 0.1.0, RRB 0.1.0, schemas, vectors, runtime, workflows, credentials, infrastructure, production, repository settings, or main. It does not close CAR8/CAR9/CAR10 findings, select ODR-002, or authorize implementation or merge.
+This analysis does not modify PDR-001, CPR 0.1.4, TAP 0.1.0, RRB 0.1.0, schemas, vectors, runtime, workflows, credentials, infrastructure, production, repository settings, or main. It does not close CAR8/CAR9/CAR10/CAR13 findings or authorize implementation or merge.
+
+
+## Owner decision record — ODR-002 (2026-12-19)
+
+- **Owner selection: Alternative A — durable evidence, quarantine, and deferred disposition.** Authenticated ingress observed while Controller time health is TIME_UNSAFE is durably recorded with its original time-health/clock evidence; payload bytes remain quarantined; deadline classification and final result disposition are deferred until trusted-time recovery and reconciliation.
+- **No Lease terminalization at TIME_UNSAFE ingress.** This decision does not consume, terminalize, or otherwise decide the attempt Lease. Any replay/conflict reservation is a distinct mechanism and must not be represented as Lease consumption.
+- **Recovery condition:** reconciliation must use the original durable receipt and original clock evidence, never recovery time as a substitute for receipt time. If the original evidence remains unbounded or unclassifiable, no timely claim or artifact promotion may be inferred; a separately specified fail-closed escalation/disposition remains required.
+- **Additional proof gates:** append-before-ack durability; unique receipt identity; authenticated-byte/fingerprint binding; idempotent exact retry and conflicting-fingerprint handling; crash-safe replay reservation; deterministic recovery across deadline expiry, revocation, grant expiry, and outbox failures; bounded retention; accurate worker-visible receipt-pending semantics.
+- **Status:** OWNER-SELECTED — CONDITIONAL. This is a policy selection, not evidence that the ledger, quarantine, reconciliation, or runtime exists or works.
+- **Decision basis:** preserve authenticated ingress evidence without making an unsupported deadline assertion or silently accepting the availability/DoS risk of Lease consumption during time failure.
+- **Explicit independence:** CPR Lease terminalization Option A/B remains OPEN and unselected. ODR-001 Model A remains independently OWNER-SELECTED — CONDITIONAL.
