@@ -16,7 +16,7 @@ Do not assume every item exposed through the WDI catalog has identical licensing
 
 ## Classification gate
 
-A public-source dataset is expected to be PUBLIC_DERIVED, not PUBLIC_SYNTHETIC. The current private control-plane policy does not permit PUBLIC_DERIVED dispatch by default. This example therefore documents a candidate only; it does not authorize download, processing, or public-worker execution.
+A public-source dataset is expected to be PUBLIC_DERIVED, not PUBLIC_SYNTHETIC. Public-worker dispatch eligibility for PUBLIC_DERIVED data has not been approved for this pilot. This example documents a candidate only; it does not authorize download, processing, or public-worker execution.
 
 ## Required intake evidence
 
