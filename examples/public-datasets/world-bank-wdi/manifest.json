@@ -4,19 +4,79 @@
   "source": {
     "publisher": "World Bank",
     "dataset": "World Development Indicators",
-    "catalog_url": "https://databank.worldbank.org/source/world-development-indicators"
+    "catalog_url": "https://datatopics.worldbank.org/world-development-indicators/"
   },
   "selection": {
-    "indicators": [],
-    "geographies": [],
-    "start_year": null,
-    "end_year": null,
-    "release_or_retrieval_date": null
+    "indicators": [
+      {
+        "code": "SP.POP.TOTL",
+        "name": "Population, total",
+        "unit": "persons"
+      },
+      {
+        "code": "NY.GDP.PCAP.KD",
+        "name": "GDP per capita (constant 2015 US$)",
+        "unit": "constant 2015 US$ per person"
+      },
+      {
+        "code": "SP.DYN.LE00.IN",
+        "name": "Life expectancy at birth, total",
+        "unit": "years"
+      },
+      {
+        "code": "SL.UEM.TOTL.ZS",
+        "name": "Unemployment, total (modeled ILO estimate)",
+        "unit": "percent of total labor force"
+      },
+      {
+        "code": "EN.ATM.CO2E.PC",
+        "name": "CO2 emissions (metric tons per capita)",
+        "unit": "metric tons per person"
+      }
+    ],
+    "geographies": [
+      {
+        "code": "WLD",
+        "name": "World"
+      },
+      {
+        "code": "EAS",
+        "name": "East Asia & Pacific"
+      },
+      {
+        "code": "ECS",
+        "name": "Europe & Central Asia"
+      },
+      {
+        "code": "LCN",
+        "name": "Latin America & Caribbean"
+      },
+      {
+        "code": "MNA",
+        "name": "Middle East & North Africa"
+      },
+      {
+        "code": "NAC",
+        "name": "North America"
+      },
+      {
+        "code": "SAS",
+        "name": "South Asia"
+      },
+      {
+        "code": "SSF",
+        "name": "Sub-Saharan Africa"
+      }
+    ],
+    "start_year": 2000,
+    "end_year": 2020,
+    "release_or_retrieval_date": null,
+    "note": "Proposed scope only; indicator/geography coverage and metadata must be verified before approval."
   },
   "license": {
     "status": "UNVERIFIED",
     "license_name": null,
-    "evidence_url": null,
+    "evidence_url": "https://datacatalog.worldbank.org/public-licenses",
     "third_party_exceptions_reviewed": false,
     "attribution_text": null
   },
@@ -29,9 +89,11 @@
   "classification": "PUBLIC_DERIVED",
   "public_worker_dispatch_eligible": false,
   "blockers": [
-    "Exact dataset and indicator selection is open",
-    "Dataset-specific license and third-party terms are unverified",
+    "Exact WDI release and retrieval date are not selected",
+    "Indicator and aggregate coverage must be verified for the proposed 2000-2020 window",
+    "Dataset/indicator license and third-party source terms are unverified",
     "Privacy/security review is incomplete",
-    "Owner approval of PUBLIC_DERIVED public-worker eligibility is absent"
+    "Owner approval of narrowly scoped PUBLIC_DERIVED public-worker eligibility is absent",
+    "No dataset artifact has been downloaded or digest-pinned"
   ]
 }
