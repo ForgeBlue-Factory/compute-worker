@@ -105,3 +105,11 @@ Specification: `contracts/protocol/RESULT-RECEIPT-BOUNDARY-SPECIFICATION-0.1.0.m
 Audit: `memory/AUDITS/2026-12-19-result-receipt-boundary-cross-audit.md`.
 
 Next: verify committed private/public parity and public-safety; obtain explicit owner decisions for RRB-001 (Model A/B), RRB-002 (TIME_UNSAFE receipt/Lease disposition), RRB-003 (uncertainty interval straddling), RRB-004 (ACTIVE attempt behavior), RRB-005 (recovery/atomicity), and RRB-006 (retention/audit access). Keep Lease A/B as a separate explicit decision. Only after owner review should a coordinated normative protocol/PDR/schema/vector revision be prepared. No implementation authorization is implied.
+
+
+## Latest handoff — receipt boundary owner decisions
+
+Decision brief: `contracts/protocol/RESULT-RECEIPT-BOUNDARY-OWNER-DECISION-BRIEF-0.1.0.md`.
+Review: `memory/AUDITS/2026-12-19-result-receipt-owner-decision-brief-review.md`.
+
+Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidence, or REJECT each ODR-001..006. CPR Lease terminalization A/B remains a separate explicit choice. No protocol option has been accepted. After owner decisions, prepare coordinated normative revisions and executable vectors; worker implementation still requires separate authorization.
