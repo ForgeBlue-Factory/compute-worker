@@ -27,3 +27,11 @@ Status: PROPOSED
 Date: 2026-12-19
 
 The worker must not receive direct credentials or read/list/delete permissions for private artifact storage. Any future transfer boundary requires separate design and approval.
+
+## W-005 — Descriptive task envelope plus separately verifiable execution grant
+
+Status: PROPOSED  
+Date: 2026-12-19  
+Record: contracts/protocol/PDR-001-TASK-GRANT.md
+
+The task envelope is not authorization. A future worker contract requires a signed grant bound to task_id, attempt_id, lease_id, grant_id, audience, immutable input/task digests, permitted capabilities, resource ceilings, validity interval, nonce, and signing-key ID. One lease authorizes one attempt; retries receive new attempt/lease/grant IDs and nonce. The controller is authoritative for atomic replay prevention and result acceptance. Candidate signature details remain subject to independent review; no wire schema is frozen and no runtime implementation is authorized.
