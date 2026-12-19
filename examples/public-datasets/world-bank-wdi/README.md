@@ -29,3 +29,8 @@ See the private Dataset Intake and Licensing Profile. Public-facing evidence mus
 ## No execution
 
 No WDI dataset was downloaded, analyzed, or added to this repository as part of this document.
+
+
+## Revised candidate scope 0.1.1
+
+The owner selected WDI-DATA-001 option B (accept with modifications). See CANDIDATE-SLICE-0.1.1.md for the revised per-indicator source, license, attribution, coverage and privacy gates, plus missing-value preservation/no-imputation requirements. The earlier 0.1.0 remains historical. This remains a candidate only: no data artifact is approved, no data values were retrieved, and public-worker dispatch remains blocked. See docs/pilots/data-analysis/WDI-DATA-001-DECISION-0.1.0.md and memory/AUDITS/2026-12-20-wdi-revised-scope-cross-audit.md (CAR26).
