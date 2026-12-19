@@ -22,7 +22,7 @@ Geographies (World Bank aggregate codes):
 - EAS — East Asia & Pacific
 - ECS — Europe & Central Asia
 - LCN — Latin America & Caribbean
-- MEA — Middle East & North Africa
+- MNA — Middle East & North Africa
 - NAC — North America
 - SAS — South Asia
 - SSF — Sub-Saharan Africa
