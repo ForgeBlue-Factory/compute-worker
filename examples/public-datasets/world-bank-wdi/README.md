@@ -37,3 +37,10 @@ Preserve missing values. No imputation, gap filling, interpolation, carry-forwar
 ## No execution
 
 No WDI dataset values or bulk file were downloaded, no coverage analysis was run, and no artifact or digest was created. This candidate does not register an executable task or authorize data retrieval, processing, runtime, workflow, runner, dispatch, or infrastructure.
+
+
+## Exact WDI metadata source mapping and personal-use scope (CAR28)
+
+Official WDI DataBank metadata has now been mapped for all five candidate indicators. The metadata pages displayed a WDI update date of 2026-12-16. Four indicators list CC BY 4.0; `EN.ATM.CO2E.PC` lists CC BY-NC 4.0. The latter aligns with the owner's stated personal non-commercial internal test intent only while that use remains non-commercial and attribution is retained. No publication, sale, sublicensing or redistribution of CO2 data/derived artifacts is allowed under this scope. The intended execution boundary is the owner's controlled machines; public/third-party worker transfer remains unauthorized.
+
+See `docs/pilots/data-analysis/WDI-INDICATOR-METADATA-SOURCE-MAP-0.1.0.md` and `docs/pilots/data-analysis/WDI-PERSONAL-TEST-USE-SCOPE-0.1.0.md`. Metadata reference periods encompass 2000-2020, but actual coverage/missingness across the candidate 5 × 8 × 21 cells has not been measured. ILO modeled unemployment contains imputed observations with high uncertainty; WPP life expectancy is interpolated from five-year periods. CAR28: PASS WITH OPEN GATES for document consistency only. No data values, bulk files, snapshot, coverage analysis, artifact/digest, execution or dispatch. Manifest remains blocked and dispatch_eligible=false.
