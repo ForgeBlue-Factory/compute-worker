@@ -72,3 +72,8 @@ Created CWP-ODR-0.1.0 and CWP-CAR11-2026-12-19-001 on the public working branch.
 ## ODR-002 owner decision — 2026-12-19 (decision supersedes prior OPEN handoff)
 
 Owner explicitly selected Alternative A conditionally: durably preserve authenticated TIME_UNSAFE ingress evidence, quarantine the submitted bytes, and defer deadline classification/final disposition until time recovery. Reconciliation must use the original durable receipt and original clock-health evidence, never recovery time. No Lease terminalization occurs at unsafe-time ingress; replay reservation remains distinct from Lease consumption. CPR Lease terminalization Option A/B remains independently OPEN and unselected. Recorded in CWP-ODR-0.1.0, CWP-ODR2-DA-0.1.0, and CWP-CAR14-2026-12-19-001. Durability, idempotency, crash recovery, revocation/deadline precedence, retention, and worker-visible response semantics remain proof/specification gates. No implementation/tests or runtime authorization.
+
+
+## ODR-002 Requirements & Acceptance Criteria — 2026-12-19
+
+Created `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md` and CAR15 cross-audit. The proposal defines 20 functional requirements, 10 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios. Private/public documents each contain 243 lines; normalized text parity verified. No tests were run. No normative protocol/schema/vector or executable changes; ODR-002 remains conditional and CPR Lease A/B remains open.
