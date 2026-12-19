@@ -54,3 +54,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Public Draft PR #1 remains open, draft, unmerged, and mergeable. Latest verified head before this memory-only update: 31e01755d5c0aee88f80eed0be57fd985ff85f59.
 - Public main remains f06d86e775557d07648dca68e1a65c56ff5d65ac.
 - Resolution and CAR4 audit files were fetched successfully from the working branch.
+
+
+## Canonical protocol resolution 0.1.2 — 2026-12-19
+
+- Added `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.2.md` (CWP-CPR-0.1.2), PROPOSED — NOT FROZEN.
+- Proposed explicit resolution of CAR4: mandatory signed deadlines with exclusive boundaries; protocol 0.1 SHA-256/lowercase-hex digest profile and deterministic ASCII input ordering; explicit resource applicability and canonical TCP destination tuples; Result status truth table separated from controller disposition.
+- Added public-safe author adversarial review `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.2-review.md` (CWP-CAR5-2026-12-19-001). CAR4 is resolved at proposal level only. Five new validation/design findings remain OPEN: timestamp parser/skew, network enforcement, immutable registry binding, lease-consumption availability trade-off, and task-runtime exit semantics.
+- Existing PDR, schemas, and vectors remain unchanged. No validator, crypto, cross-language digest, clock, network, replay, resource, artifact, or runtime tests were run. CAR3/AR2 remain open.
+- NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
