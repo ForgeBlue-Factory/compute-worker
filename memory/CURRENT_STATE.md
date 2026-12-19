@@ -48,3 +48,9 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added memory/AUDITS/2026-12-19-canonical-protocol-resolution-audit.md (CWP-CAR4-2026-12-19-001). Four findings remain OPEN: deadline source/binding (HIGH), digest encoding/order (HIGH), resource applicability/destination identity (MEDIUM), and status-dependent result constraints (MEDIUM).
 - CAR3 and AR2 findings remain open. Existing PDR, schemas, and vectors are unchanged. No validator, crypto, replay, resource, artifact, or runtime tests were run.
 - NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
+
+## Verification after 0.1.1 resolution stage
+
+- Public Draft PR #1 remains open, draft, unmerged, and mergeable. Latest verified head before this memory-only update: 31e01755d5c0aee88f80eed0be57fd985ff85f59.
+- Public main remains f06d86e775557d07648dca68e1a65c56ff5d65ac.
+- Resolution and CAR4 audit files were fetched successfully from the working branch.
