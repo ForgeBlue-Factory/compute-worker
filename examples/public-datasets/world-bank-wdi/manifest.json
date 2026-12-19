@@ -89,11 +89,19 @@
   "classification": "PUBLIC_DERIVED",
   "public_worker_dispatch_eligible": false,
   "blockers": [
-    "Exact WDI release and retrieval date are not selected",
+    "Exact WDI snapshot/retrieval date and artifact are not selected",
     "Indicator and aggregate coverage must be verified for the proposed 2000-2020 window",
-    "Dataset/indicator license and third-party source terms are unverified",
+    "Per-indicator source-provider rights, license terms and attribution remain unverified",
     "Privacy/security review is incomplete",
-    "Owner approval of narrowly scoped PUBLIC_DERIVED public-worker eligibility is absent",
+    "Conditional WDI-ELIG-001 policy pathway is not effective; dataset-specific approval is absent",
     "No dataset artifact has been downloaded or digest-pinned"
-  ]
+  ],
+  "candidate_scope_revision": "0.1.1",
+  "owner_decision": {
+    "decision_id": "CWP-WDI-DATA-001-ODR-0.1.0",
+    "decision": "ACCEPT_WITH_MODIFICATIONS",
+    "scope_only": true,
+    "dataset_approved": false,
+    "dispatch_authorized": false
+  }
 }
