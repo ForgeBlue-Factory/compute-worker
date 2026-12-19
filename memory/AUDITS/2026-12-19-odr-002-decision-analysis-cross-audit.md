@@ -1,7 +1,7 @@
 # ODR-002 Decision Analysis Cross-Audit
 
 - Audit ID: CWP-CAR13-2026-12-19-001
-- Cross-repository counterpart: CWP-CAR13-2026-12-19-001
+- Cross-repository counterpart: FBC-CAR13-2026-12-19-001
 - Date: 2026-12-19
 - Status: DOCUMENTATION REVIEW — NO OWNER DECISION
 - Scope: ODR-002 TIME_UNSAFE Result submission decision analysis
