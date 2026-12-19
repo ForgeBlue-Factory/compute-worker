@@ -13,3 +13,6 @@ Public audit reports must not reveal private control-plane implementation detail
 - 2026-12-19 — Public canonical worker protocol resolution 0.1.1 author audit (CWP-CAR4-2026-12-19-001): 4 OPEN findings (2 HIGH, 2 MEDIUM); design proposal only, no schema approval or finding closure.
 
 - 2026-12-19 — Public canonical worker protocol resolution 0.1.2 author adversarial review (CWP-CAR5-2026-12-19-001): CAR4 resolved at proposal level; 5 new OPEN findings (1 HIGH, 4 MEDIUM); no schema approval or implementation authorization.
+
+
+- 2026-12-19 — Public canonical protocol resolution 0.1.3 author adversarial review (CWP-CAR6-2026-12-19-001): 1 HIGH and 4 MEDIUM findings remain OPEN; design proposal only, no schema approval or implementation authorization.
