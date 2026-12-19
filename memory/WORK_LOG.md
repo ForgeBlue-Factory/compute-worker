@@ -116,3 +116,15 @@ CWP-CAR20-2026-12-19-001 is PASS WITH OPEN GATES for documentation completeness/
 Added the proposed CWP-DRA-0.1.0 in the protocol documentation path and the cross-audit `memory/AUDITS/2026-12-20-durability-readiness-assessment-cross-audit.md` (CWP-CAR21-2026-12-20-001). The 403-line assessment maps all DTS-001..026 to readiness tiers, local feasibility, blockers and minimum future environment/tooling. It defines L0 static, L1 deterministic local, L2 local integration/multi-process, L3 distributed failure-domain and G governance/independent-review tiers. Both copies are 403 lines / 29,541 characters and identical after normalizing only the repository-specific Document ID.
 
 CWP-CAR21-2026-12-20-001: PASS WITH OPEN GATES for documentation completeness, traceability and environment classification only. Project remains NOT READY for durability acceptance or implementation. L0/L1 preparation can be local; L2 local simulations cannot prove L3 host/device/network/zone/region tolerance. All 56 DAM cells remain OPEN / FC; ODR-001/002 remain conditional; DRL-DEC-001..012 and CPR Lease A/B remain open. No harness/code/service/database/container/cloud resource was created; no tests, fault injection, benchmark, restore rehearsal or runtime was executed. No credentials, workflow, runner, dispatch, infrastructure, production change, main-branch change or merge. This document grants no execution or provisioning authority.
+
+
+## 2026-12-20 — Data Analysis Pilot 0.1.0
+
+
+
+## Data Analysis Pilot 0.1.0 — 2026-12-20
+
+Added public-safe proposed Pilot materials: `docs/pilots/data-analysis/README.md` (CWP-DAP-0.1.0), `contracts/task-types/DATASET-EDA-0.1.0.md` (CWP-DTV1-0.1.0), `contracts/result-types/DATA-ANALYSIS-RESULT-0.1.0.md` (CWP-DARV1-0.1.0), and candidate WDI intake README/manifest. Added `memory/AUDITS/2026-12-20-data-analysis-pilot-cross-audit.md` (CWP-CAR22-2026-12-20-001): PASS WITH OPEN GATES, scoped document-level review.
+
+Pilot selection: GENERAL / PUBLIC / STANDARD. WDI is a candidate only; dataset-specific licensing, privacy and approval remain open. PUBLIC_DERIVED eligibility has not been granted for public-worker dispatch; public availability is not authorization. Task/result profiles supplement but do not modify canonical schemas or protocol semantics. No dataset was downloaded, no analysis/tests/runtime were run, and no workflow/runner/dispatch/credentials/infrastructure/merge/main change was made.
+
