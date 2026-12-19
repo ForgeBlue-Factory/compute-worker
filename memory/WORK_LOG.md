@@ -29,3 +29,8 @@
 - Added proposed public Canonical Protocol Resolution 0.1.3 (CWP-CPR-0.1.3): fixed whole-second UTC lexical timestamps; bound Grant interpretation to immutable registry snapshot and entry digests; selected NETWORK_NONE_V1 as the initial fail-closed profile; separated PROCESS_V1 and NON_PROCESS_V1 outcome contracts; and specified authenticated attempt-bound Lease terminalization.
 - Added CWP-CAR6-2026-12-19-001 public-safe author adversarial review. One HIGH and four MEDIUM findings remain OPEN: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotent Lease transition/quarantine, and closed outcome-adapter contract.
 - CAR5-002 is conservatively addressed for the initial no-egress profile; CAR5-001 remains partially open; CAR5-004 remains subject to owner acceptance. No PDR/schema/vector changes or executable validation. No runtime, workflow, runner, dispatch, key, secret, Vault, relay, infrastructure, production, or merge operation.
+
+
+- Added proposed public Canonical Protocol Resolution 0.1.4 (CWP-CPR-0.1.4): JCS canonical registry packaging and digest preimages; controller-authoritative online activation/revocation; durable idempotent Lease submission and quarantine/outbox recovery; closed declarative outcome adapter.
+- Added CWP-CAR7-2026-12-19-001 public-safe author adversarial review. Four CAR6 design gaps are addressed at proposal level. Two gates remain OPEN: HIGH trusted-controller-clock assurance and MEDIUM owner selection of Lease terminalization Option A or B.
+- No JCS vectors, clock tests, state-machine/DB/object-store tests, adapter tests, schema/PDR/vector changes, or independent review. No runtime/workflow/runner/dispatch/credential/key/Vault/relay/infra/production/settings/merge work.
