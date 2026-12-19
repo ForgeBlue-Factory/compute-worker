@@ -65,3 +65,5 @@ Created CWP-ODR-0.1.0 and CWP-CAR11-2026-12-19-001 on the public working branch.
 - Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
 - ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
 - No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
+
+- ODR-002 TIME_UNSAFE decision analysis added in `contracts/protocol/ODR-002-TIME-UNSAFE-SUBMISSION-DECISION-ANALYSIS-0.1.0.md`; cross-audit FBC-CAR13 recorded. Three alternatives, invariants, recovery matrix, replay reservation distinction, worker-visible response categories, and test scenarios documented. Owner choice intentionally remains OPEN; no normative or executable changes and no tests run.
