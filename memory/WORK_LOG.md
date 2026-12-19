@@ -87,3 +87,11 @@ Created `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md` and `memory/
 ## 2026-12-19 — Durable Receipt Ledger Decision Record 0.1.0 / CAR17
 
 Created `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md` and `memory/AUDITS/2026-12-19-durable-receipt-ledger-decision-record-cross-audit.md` on the private working branch. The 376-line record decomposes all 12 DRL decisions into candidates, criteria, risks, evidence, dependencies, and owner disposition rules. CAR17 PASS WITH OPEN GATES; author cross-review only. All decisions remain OPEN and no technology or policy selected. No tests, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
+
+
+## Failure Model & Durability Requirements 0.1.0 / CAR18 — 2026-12-19
+
+- Added `contracts/protocol/FAILURE-MODEL-AND-DURABILITY-REQUIREMENTS-0.1.0.md` (CWP-FMD-0.1.0), a 216-line architecture-neutral proposal covering data classes R1–R7, failure domains F1–F8 (process, host, disk/device, network partition, Availability Zone, regional disaster, operator/configuration, logical/application), ACK/durability boundaries, owner-selected RPO/RTO, recovery/idempotency, degraded modes, backup/restore, security/privacy, and an evidence package.
+- Added `memory/AUDITS/2026-12-19-failure-model-durability-cross-audit.md` (CWP-CAR18-2026-12-19-001). CAR18: PASS WITH OPEN GATES; documentation-level author cross-audit only, not independent assurance or proof of failure tolerance.
+- Public/private documents are 216 lines each; normalized text parity verified. No failure tolerance, numeric RPO/RTO/SLO, ACK contract, storage/replication topology, quorum, backup policy, or provider selected. All owner parameters remain OPEN.
+- ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL; DRL-DEC-001..012 remain OPEN; CPR Lease terminalization A/B remains independently OPEN. No tests, fault injection, restore rehearsal, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
