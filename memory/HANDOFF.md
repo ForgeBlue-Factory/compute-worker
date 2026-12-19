@@ -58,3 +58,15 @@ Audit: `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.2-review.md` 
 The public proposal resolves CAR4 at design-document level: mandatory signed deadlines; SHA-256/lowercase-hex digest profile and deterministic input ordering; explicit resource applicability and canonical TCP endpoint tuples; Result status truth table and separate controller disposition. CAR4 is not independently validated or formally closed. CAR5 records five open gates: timestamp parser/skew, network enforcement, immutable task-registry binding, lease-consumption availability trade-off, and task-runtime exit semantics.
 
 Next: review CAR5 and resolve those validation/design gates before coordinated PDR/schema/vector migration. Existing PDR/schemas/vectors remain unchanged. No runtime, workflow, runner, dispatch, key, secret, Vault, relay, infrastructure, main change, or merge.
+
+
+## Latest stage: public canonical protocol resolution 0.1.3
+
+Resolution: `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.3.md` (CWP-CPR-0.1.3), PROPOSED — NOT FROZEN.
+Audit: `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.3-review.md` (CWP-CAR6-2026-12-19-001).
+
+The proposal fixes UTC whole-second timestamp syntax (but not the trusted-clock/skew deployment profile); binds registry ID/version/snapshot digest/entry digest; sets NETWORK_NONE_V1 as the initial no-egress profile; separates PROCESS_V1 from NON_PROCESS_V1 via immutable outcome adapters; and defines authenticated attempt-bound submission terminalization versus unbound submissions.
+
+CAR6 records one HIGH and four MEDIUM OPEN findings: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotency/quarantine, and closed outcome-adapter contract. The initial no-egress profile is a design constraint, not tested enforcement. Lease terminalization remains an owner-acceptance gate. Existing PDR/schemas/vectors remain unchanged. NO-GO for protocol acceptance, schema freeze, and worker implementation.
+
+Next: resolve the CAR6 gates with a deterministic registry package format, trusted-time contract, revocation freshness model, atomic state/outbox design, and declarative outcome adapter schema; then cross-audit public/private parity before proposing coordinated PDR/schema/vector migration.
