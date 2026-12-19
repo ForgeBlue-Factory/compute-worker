@@ -97,3 +97,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - CAR9-003 HIGH OPEN: time-unsafe authenticated result submission and Lease terminalization must be resolved atomically; do not infer Lease Option A/B.
 - CAR9-004 MEDIUM OPEN: behavior of ACTIVE attempts during time degradation remains unspecified.
 - CAR9-001 is PASS at document parity level only. CAR8-001 through CAR8-005 remain OPEN. No clock/NTS/runtime/infrastructure or tests were configured/executed; CPR, PDR, schemas, and vectors unchanged.
+
+
+## Result receipt boundary specification 0.1.0 — 2026-12-19
+
+- Added `contracts/protocol/RESULT-RECEIPT-BOUNDARY-SPECIFICATION-0.1.0.md` (CWP-RRB-0.1.0), PROPOSED — NOT FROZEN.
+- Added `memory/AUDITS/2026-12-19-result-receipt-boundary-cross-audit.md` (CWP-CAR10-2026-12-19-001).
+- The proposal decomposes CAR9-002/003/004 into RRB-001..006. It presents durable authenticated-ingress receipt ledger (Model A, preferred candidate but NOT SELECTED) versus database transaction timestamp (Model B, NOT SELECTED); defines candidate trusted-time interval classifications; and specifies requirements for idempotency, crash recovery, quarantine/outbox reconciliation, TIME_UNSAFE submissions, and ACTIVE attempts.
+- No authoritative receipt model, interval-straddling policy, TIME_UNSAFE Lease behavior, or ACTIVE-attempt policy was selected. CPR 0.1.4 Lease Option A/B remains an explicit owner decision. CAR8-001..005 and CAR9-002..004 remain OPEN; proposal creation does not close findings.
+- PDR, CPR, TAP, schemas, vectors, runtime, workflows, credentials, infrastructure, and main were not changed. No executable tests or runtime operations were performed.
