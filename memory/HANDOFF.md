@@ -97,3 +97,11 @@ Next: obtain explicit owner decision on Lease terminalization; specify and indep
 Latest stage: CAR9 cross-audit completed on the two working branches. Profile parity is verified at text level (148 lines; no substantive diffs after ID/header normalization); public profile scan found no obvious private markers.
 
 New open gates: (1) define exact authoritative result-receipt timestamp capture point and queue/transaction deadline race; (2) define atomic time-unsafe submission disposition without assuming Lease terminalization Option A/B; (3) define worker-visible behavior for ACTIVE attempts during time degradation. CAR8-001..005 remain open. No schema/PDR/vector changes or runtime tests. Continue only with documentation-level analysis until owner choices and evidence gates are satisfied.
+
+
+## Latest handoff — result receipt boundary proposal
+
+Specification: `contracts/protocol/RESULT-RECEIPT-BOUNDARY-SPECIFICATION-0.1.0.md`.
+Audit: `memory/AUDITS/2026-12-19-result-receipt-boundary-cross-audit.md`.
+
+Next: verify committed private/public parity and public-safety; obtain explicit owner decisions for RRB-001 (Model A/B), RRB-002 (TIME_UNSAFE receipt/Lease disposition), RRB-003 (uncertainty interval straddling), RRB-004 (ACTIVE attempt behavior), RRB-005 (recovery/atomicity), and RRB-006 (retention/audit access). Keep Lease A/B as a separate explicit decision. Only after owner review should a coordinated normative protocol/PDR/schema/vector revision be prepared. No implementation authorization is implied.
