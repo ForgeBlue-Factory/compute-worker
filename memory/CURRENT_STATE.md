@@ -173,3 +173,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-failure-model-durability-cross-audit.md` (CWP-CAR18-2026-12-19-001). CAR18: PASS WITH OPEN GATES; documentation-level author cross-audit only, not independent assurance or proof of failure tolerance.
 - Public/private documents are 216 lines each; normalized text parity verified. No failure tolerance, numeric RPO/RTO/SLO, ACK contract, storage/replication topology, quorum, backup policy, or provider selected. All owner parameters remain OPEN.
 - ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL; DRL-DEC-001..012 remain OPEN; CPR Lease terminalization A/B remains independently OPEN. No tests, fault injection, restore rehearsal, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
+
+
+## Durability Acceptance Matrix 0.1.0 / CAR19 — 2026-12-19
+
+- Added `contracts/protocol/DURABILITY-ACCEPTANCE-MATRIX-0.1.0.md` (CWP-DAM-0.1.0), a 220-line proposal with a 7×8 matrix: 7 data classes × 8 failure domains = 56 owner acceptance cells, all OPEN. Includes 26 proposed acceptance criteria, per-failure-domain evidence plan, traceability, evidence-record template, and separate owner/architecture/test/evidence/protocol/implementation gates.
+- Added `memory/AUDITS/2026-12-19-durability-acceptance-matrix-cross-audit.md` (CWP-CAR19-2026-12-19-001): PASS WITH OPEN GATES. Author documentation cross-audit only; not independent assurance or proof of durability.
+- Public/private matrices are 220 lines each and normalized substantive text parity is verified; audits are 45 lines each and parity is verified. Public document text scan and repository-wide secret scan are distinct; this stage performed document-level review only.
+- No owner disposition was selected for any cell. No RPO/RTO, loss allowance, ACK contract, degraded-mode policy, storage/replication topology, quorum, backup policy, or provider selected. ODR-001/002 remain OWNER-SELECTED — CONDITIONAL; DRL-DEC-001..012 and CPR Lease A/B remain OPEN.
+- No tests, fault injection, benchmark, restore rehearsal, runtime, workflow, credentials, infrastructure, production change, main-branch change, or merge. Documentation-only; Draft PR retained.
