@@ -95,7 +95,6 @@
     "Privacy/security review is incomplete",
     "Conditional WDI-ELIG-001 policy pathway is not effective; dataset-specific approval is absent",
     "No dataset artifact has been downloaded or digest-pinned",
-    "Exact WDI snapshot/retrieval date and artifact are not selected",
     "Coverage/missingness across the proposed 5 x 8 x 21 cells has not been measured",
     "Public/third-party worker transfer is not authorized; intended execution boundary is owner-controlled machines",
     "Attribution and exact retrieval-time metadata/license evidence must be retained with any future artifact"
