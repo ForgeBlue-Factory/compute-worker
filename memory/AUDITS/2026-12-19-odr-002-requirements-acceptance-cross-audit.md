@@ -21,7 +21,7 @@ Documentation-level cross-review of the ODR-002 requirements and acceptance crit
 | CAR15-004 | Receipt, authentication, acceptance, disposition, promotion are distinct | PASS | Requirements and conceptual states preserve the separation. |
 | CAR15-005 | Original time evidence governs recovery | PASS | Recovery-time substitution is prohibited; interval ambiguity remains non-accepted. |
 | CAR15-006 | Idempotency, conflicts, crash recovery, outbox, revocation and deadline races covered | PASS WITH OPEN GATES | Requirements and test catalogue exist; exact design choices remain unresolved. |
-| CAR15-007 | Public/private content parity | PENDING VERIFICATION | Requires normalized text comparison of the two authored documents. |
+| CAR15-007 | Public/private content parity | PASS AT DOCUMENT-TEXT LEVEL | Both documents are 243 lines; normalized text comparison after repository-specific ID/scope substitution is identical. |
 | CAR15-008 | No accidental normative or implementation change | PASS | Document is PROPOSED — NOT FROZEN; no schemas, protocol, runtime, or tests changed. |
 | CAR15-009 | Independent security/operational evidence | OPEN | This is an author cross-review, not independent assurance or execution evidence. |
 | CAR15-010 | Privacy, retention, quotas, least privilege and auditability | PASS WITH OPEN GATES | Requirements are present; numeric values and operational design remain unresolved. |
