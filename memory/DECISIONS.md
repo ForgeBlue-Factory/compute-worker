@@ -52,3 +52,12 @@ Date: 2026-12-19
 Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.2.md
 
 Propose mandatory signed deadlines with exclusive boundary semantics; SHA-256/lowercase-hex digest objects with exact byte preimages and deterministic ASCII input ordering; explicit resource applicability and canonical TCP destination tuples; and a Result status truth table separated from controller disposition. CAR4 is resolved at proposal level only; CAR5 findings remain open. No PDR/schema/vector is accepted or changed and no worker implementation is authorized.
+
+
+## W-008 — Public canonical protocol resolution 0.1.3
+
+Status: PROPOSED
+Date: 2026-12-19
+Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.3.md
+
+Propose whole-second UTC timestamp syntax; immutable registry and task-entry digest binding; NETWORK_NONE_V1 as the initial no-egress profile; registry-bound PROCESS_V1/NON_PROCESS_V1 outcomes; and a one-attempt Lease rule distinguishing authenticated attempt-bound submissions from unbound traffic. Trusted-clock uncertainty, registry packaging, revocation freshness, atomic idempotency/quarantine, and outcome-adapter closure remain open. No PDR/schema/vector is accepted or changed and no worker implementation is authorized.
