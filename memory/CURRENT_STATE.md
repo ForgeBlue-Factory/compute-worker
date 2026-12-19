@@ -165,3 +165,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-durable-receipt-ledger-decision-record-cross-audit.md` (CWP-CAR17-2026-12-19-001). Result PASS WITH OPEN GATES; author documentation cross-review only.
 - Public/private decision records each contain 376 lines; normalized text parity verified. All 12 decisions remain OPEN; no topology, RPO, replication mode, identity/fingerprint scheme, ACK contract, or retention policy selected.
 - ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization A/B remains independently OPEN. No tests, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
+
+
+## Failure Model & Durability Requirements 0.1.0 / CAR18 — 2026-12-19
+
+- Added `contracts/protocol/FAILURE-MODEL-AND-DURABILITY-REQUIREMENTS-0.1.0.md` (CWP-FMD-0.1.0), a 216-line architecture-neutral proposal covering data classes R1–R7, failure domains F1–F8 (process, host, disk/device, network partition, Availability Zone, regional disaster, operator/configuration, logical/application), ACK/durability boundaries, owner-selected RPO/RTO, recovery/idempotency, degraded modes, backup/restore, security/privacy, and an evidence package.
+- Added `memory/AUDITS/2026-12-19-failure-model-durability-cross-audit.md` (CWP-CAR18-2026-12-19-001). CAR18: PASS WITH OPEN GATES; documentation-level author cross-audit only, not independent assurance or proof of failure tolerance.
+- Public/private documents are 216 lines each; normalized text parity verified. No failure tolerance, numeric RPO/RTO/SLO, ACK contract, storage/replication topology, quorum, backup policy, or provider selected. All owner parameters remain OPEN.
+- ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL; DRL-DEC-001..012 remain OPEN; CPR Lease terminalization A/B remains independently OPEN. No tests, fault injection, restore rehearsal, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
