@@ -67,3 +67,8 @@ Created CWP-ODR-0.1.0 and CWP-CAR11-2026-12-19-001 on the public working branch.
 - No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
 
 - ODR-002 TIME_UNSAFE decision analysis added in `contracts/protocol/ODR-002-TIME-UNSAFE-SUBMISSION-DECISION-ANALYSIS-0.1.0.md`; cross-audit FBC-CAR13 recorded. Three alternatives, invariants, recovery matrix, replay reservation distinction, worker-visible response categories, and test scenarios documented. Owner choice intentionally remains OPEN; no normative or executable changes and no tests run.
+
+
+## ODR-002 owner decision — 2026-12-19 (decision supersedes prior OPEN handoff)
+
+Owner explicitly selected Alternative A conditionally: durably preserve authenticated TIME_UNSAFE ingress evidence, quarantine the submitted bytes, and defer deadline classification/final disposition until time recovery. Reconciliation must use the original durable receipt and original clock-health evidence, never recovery time. No Lease terminalization occurs at unsafe-time ingress; replay reservation remains distinct from Lease consumption. CPR Lease terminalization Option A/B remains independently OPEN and unselected. Recorded in CWP-ODR-0.1.0, CWP-ODR2-DA-0.1.0, and CWP-CAR14-2026-12-19-001. Durability, idempotency, crash recovery, revocation/deadline precedence, retention, and worker-visible response semantics remain proof/specification gates. No implementation/tests or runtime authorization.
