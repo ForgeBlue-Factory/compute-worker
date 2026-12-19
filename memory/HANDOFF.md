@@ -205,3 +205,9 @@ Next: owner review the public-derived eligibility gate and exact dataset/indicat
 Added `examples/public-datasets/world-bank-wdi/CANDIDATE-SLICE-0.1.0.md` (CWP-WDI-SLICE-0.1.0), updated the candidate README and manifest with proposed geography/indicator/year scope, and recorded CAR23 at `memory/AUDITS/2026-12-20-wdi-candidate-and-eligibility-cross-audit.md` (CWP-CAR23-2026-12-20-001). The manifest remains CANDIDATE_NOT_APPROVED, PUBLIC_DERIVED, dispatch_eligible=false, with no artifact digest. Third-party rights and coverage are unverified. No data download, analysis, tests, runtime, workflow, runner, dispatch, infrastructure, main change, or merge.
 
 Next required owner input: decide WDI-ELIG-001 and WDI-DATA-001 independently. No policy change or execution is implied. After owner disposition, update the relevant policy/specification only with explicit authorization, complete per-series license/privacy/coverage evidence, and keep public dispatch blocked until all gates close.
+
+## PUBLIC_DERIVED owner decision — 2026-12-20
+
+Owner selected a narrow exact-digest-bound exception pathway in principle. Public notice: `docs/pilots/data-analysis/PUBLIC-DERIVED-ELIGIBILITY-DECISION-0.1.0.md` (CWP-WDI-ELIG-001-ODR-0.1.0). This is conditional and not effective for dispatch; default-deny remains active. WDI manifest remains CANDIDATE_NOT_APPROVED / PUBLIC_DERIVED / dispatch_eligible=false. CAR24: CWP-CAR24-2026-12-20-001, scoped document review with open gates. No data download/analysis or execution actions.
+
+Next: draft a narrow policy amendment proposal and approval-record semantics for owner review; separately obtain WDI-DATA-001 disposition. Do not update the effective policy or dispatch until that review and explicit effectiveness authorization are complete.
