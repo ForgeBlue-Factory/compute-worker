@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://forgeblueai.github.io/forgeblue-compute/schemas/execution-grant.schema.json",
+  "$id": "urn:forgeblue:compute:execution-grant:0.1.0",
   "title": "ForgeBlue Execution Grant (draft)",
   "description": "Controller-issued authorization claims. Schema validation does not verify signature, issuer trust, replay state, or enforcement. Signature serialization remains open.",
   "type": "object",
