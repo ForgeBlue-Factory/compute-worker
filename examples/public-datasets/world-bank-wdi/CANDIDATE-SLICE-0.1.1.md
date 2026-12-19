@@ -14,6 +14,10 @@ The governing rule is per-indicator, per-source and per-artifact approval. A ser
 
 ## 2. Source and metadata evidence
 
+A read-only WDI DataBank metadata source map is now available at `docs/pilots/data-analysis/WDI-INDICATOR-METADATA-SOURCE-MAP-0.1.0.md`. It records the current source organization, reference period, periodicity, aggregation method and metadata license for each candidate indicator. Four indicators list CC BY 4.0; `EN.ATM.CO2E.PC` lists CC BY-NC 4.0. The owner clarified that the intended use is personal, non-commercial testing on owner-controlled machines only. Attribution remains required; CO2 data/derived artifacts must not be published, sold, sublicensed or redistributed. Transfer to public/third-party workers is not authorized. The owner-use boundary is recorded in `docs/pilots/data-analysis/WDI-PERSONAL-TEST-USE-SCOPE-0.1.0.md`.
+
+
+
 Candidate source: World Bank World Development Indicators (WDI).
 
 The World Bank's general dataset guidance describes CC BY 4.0 as the default for datasets produced by the World Bank, while warning that third-party datasets/indicators may have different terms. WDI presence alone is not proof that every source component is covered by the same license.
