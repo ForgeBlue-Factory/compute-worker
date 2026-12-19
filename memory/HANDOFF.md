@@ -192,3 +192,10 @@ CWP-CAR20-2026-12-19-001 is PASS WITH OPEN GATES for documentation completeness/
 Added the proposed CWP-DRA-0.1.0 in the protocol documentation path and the cross-audit `memory/AUDITS/2026-12-20-durability-readiness-assessment-cross-audit.md` (CWP-CAR21-2026-12-20-001). The 403-line assessment maps all DTS-001..026 to readiness tiers, local feasibility, blockers and minimum future environment/tooling. It defines L0 static, L1 deterministic local, L2 local integration/multi-process, L3 distributed failure-domain and G governance/independent-review tiers. Both copies are 403 lines / 29,541 characters and identical after normalizing only the repository-specific Document ID.
 
 CWP-CAR21-2026-12-20-001: PASS WITH OPEN GATES for documentation completeness, traceability and environment classification only. Project remains NOT READY for durability acceptance or implementation. L0/L1 preparation can be local; L2 local simulations cannot prove L3 host/device/network/zone/region tolerance. All 56 DAM cells remain OPEN / FC; ODR-001/002 remain conditional; DRL-DEC-001..012 and CPR Lease A/B remain open. No harness/code/service/database/container/cloud resource was created; no tests, fault injection, benchmark, restore rehearsal or runtime was executed. No credentials, workflow, runner, dispatch, infrastructure, production change, main-branch change or merge. This document grants no execution or provisioning authority.
+
+
+## Current workstream — Data Analysis Pilot 0.1.0
+
+Public worker contract and examples are recorded on the existing documentation branch. The Pilot is GENERAL / PUBLIC / STANDARD. WDI remains a candidate only. Do not dispatch PUBLIC_DERIVED data until dataset-specific legal/privacy review and an explicit owner-approved eligibility policy decision exist. All Pilot documents are proposed and not frozen; no execution is authorized.
+
+Next: owner review the public-derived eligibility gate and exact dataset/indicator selection; then cross-review the task/result profile and acceptance criteria. Any local prototype or public execution requires separate explicit authorization.
