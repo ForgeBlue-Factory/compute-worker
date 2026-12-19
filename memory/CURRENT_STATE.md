@@ -131,3 +131,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Analysis separates authentication, durable receipt, time classification, result disposition, Lease terminalization, and artifact promotion. It compares three alternatives and details recovery, replay/conflict, revocation, deadline-expiry, and worker-visible response questions.
 - ODR-002 remains OPEN. ODR-001 remains OWNER-SELECTED — CONDITIONAL; ODR-003..006 remain OPEN; CPR Lease terminalization A/B remains undecided.
 - No normative protocol, PDR, schema, vector, runtime, workflow, credential, infrastructure, production, settings, or main changes. No tests or execution; no merge or implementation authorization.
+
+
+## ODR-002 owner decision — 2026-12-19
+
+- Owner selected Alternative A: durable authenticated evidence + quarantine + deferred disposition for TIME_UNSAFE ingress, conditionally.
+- Do not classify deadline timeliness or terminalize the Lease at unsafe-time ingress. Reconcile after recovery using the original durable receipt and original clock-health evidence, not recovery time.
+- Replay/conflict reservation, if specified, is distinct from Lease consumption. CPR Lease terminalization Option A/B remains OPEN and unselected.
+- Durability-before-ack, unique receipt identity, authenticated-byte/fingerprint binding, idempotency, crash recovery, revocation/deadline reconciliation, retention, and worker-visible response semantics remain proof/specification gates.
+- No ledger, quarantine runtime, replay reservation, recovery implementation, schema/vector/PDR/CPR/TAP/RRB change, workflow, credential, infrastructure, production, or main change. No tests, merge, or implementation authorization.
