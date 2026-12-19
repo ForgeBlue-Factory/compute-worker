@@ -3,7 +3,7 @@
 Document ID: CWP-CPR-0.1.4
 Status: PROPOSED — NOT FROZEN
 Date: 2026-12-19
-Supersedes for design discussion: FBC-CPR-0.1.3
+Supersedes for design discussion: CWP-CPR-0.1.3
 Authority: design proposal only; no implementation or settings authorization
 
 ## 1. Scope and disposition
