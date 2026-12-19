@@ -145,7 +145,7 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 ## ODR-002 Requirements & Acceptance Criteria — 2026-12-19
 
 - Added `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md`.
-- Proposal decomposes owner-selected ODR-002 Alternative A into 20 functional requirements, 10 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios.
+- Proposal decomposes owner-selected ODR-002 Alternative A into 20 functional requirements, 11 non-functional/security requirements, 22 acceptance criteria, and 20 proposed test scenarios.
 - Core invariants: durable authenticated receipt before acknowledgement; quarantine; no deadline classification and no Lease terminalization during TIME_UNSAFE; recovery uses original receipt/time evidence; replay reservation remains separate from Lease; no promotion before accepted disposition and validation.
 - Private/public documents are 243 lines each and normalized text parity verified. Status PROPOSED — NOT FROZEN; criteria and tests are not executed.
 - CPR Lease terminalization Option A/B remains OPEN. No protocol/schema/vector/PDR/CPR/TAP/RRB/runtime/workflow/credential/infrastructure/production/main changes; no tests or merge.
