@@ -206,3 +206,7 @@ Pilot selection: GENERAL / PUBLIC / STANDARD. WDI is a candidate only; dataset-s
 ## WDI candidate slice — 2026-12-20
 
 Added `examples/public-datasets/world-bank-wdi/CANDIDATE-SLICE-0.1.0.md` (CWP-WDI-SLICE-0.1.0), updated the candidate README and manifest with proposed geography/indicator/year scope, and recorded CAR23 at `memory/AUDITS/2026-12-20-wdi-candidate-and-eligibility-cross-audit.md` (CWP-CAR23-2026-12-20-001). The manifest remains CANDIDATE_NOT_APPROVED, PUBLIC_DERIVED, dispatch_eligible=false, with no artifact digest. Third-party rights and coverage are unverified. No data download, analysis, tests, runtime, workflow, runner, dispatch, infrastructure, main change, or merge.
+
+## PUBLIC_DERIVED owner decision — 2026-12-20
+
+Owner selected a narrow exact-digest-bound exception pathway in principle. Public notice: `docs/pilots/data-analysis/PUBLIC-DERIVED-ELIGIBILITY-DECISION-0.1.0.md` (CWP-WDI-ELIG-001-ODR-0.1.0). This is conditional and not effective for dispatch; default-deny remains active. WDI manifest remains CANDIDATE_NOT_APPROVED / PUBLIC_DERIVED / dispatch_eligible=false. CAR24: CWP-CAR24-2026-12-20-001, scoped document review with open gates. No data download/analysis or execution actions.
