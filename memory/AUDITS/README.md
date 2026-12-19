@@ -21,3 +21,5 @@ Public audit reports must not reveal private control-plane implementation detail
 - 2026-12-19 — Public canonical protocol resolution 0.1.4 author adversarial review (CWP-CAR7-2026-12-19-001): four CAR6 design gaps addressed at proposal level; 1 HIGH and 1 MEDIUM OPEN gates remain; no schema approval or implementation authorization.
 
 - 2026-12-19 — Controller time assurance profile author adversarial review (CWP-CAR8-2026-12-19-001): five OPEN findings (2 HIGH, 3 MEDIUM); requirements decomposition only, no deployment evidence or implementation authorization.
+
+- 2026-12-19 — Controller time assurance cross-audit (CWP-CAR9-2026-12-19-001): public/private profile text parity PASS; three OPEN findings (1 HIGH, 2 MEDIUM) on receipt timestamp boundary, time-unsafe Lease disposition, and ACTIVE-attempt degradation behavior. No implementation authorization.
