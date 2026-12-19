@@ -32,7 +32,7 @@ Metadata review identifies the following source provenance:
 | Unemployment, modeled ILO estimate | SL.UEM.TOTL.ZS | ILO Modelled Estimates database (ILOEST), ILO | Confirm ILO source terms, attribution and reuse/redistribution conditions |
 | CO2 emissions per capita | EN.ATM.CO2E.PC | Climate Watch Historical GHG Emissions, World Resources Institute | Confirm WRI/Climate Watch license and attribution; metadata indicates 1990–2020 source period |
 
-This is metadata provenance, not a legal conclusion. The current public metadata review does not establish a complete, series-specific rights chain for any of the five indicators. All five therefore remain RIGHTS_REVIEW_REQUIRED.
+This is metadata provenance and a metadata-level license observation, not a blanket legal opinion. The WDI metadata lists four indicators as CC BY 4.0 and EN.ATM.CO2E.PC as CC BY-NC 4.0. Under the owner's stated personal non-commercial internal-test scope, these metadata licenses are compatible at the metadata level if attribution and the CO2 non-commercial restriction are respected. Dataset/artifact approval remains pending because no exact snapshot, source bytes, attribution package or artifact digest is pinned. Public/third-party worker transfer is not authorized.
 
 ## 3. Revised bounded candidate scope
 
