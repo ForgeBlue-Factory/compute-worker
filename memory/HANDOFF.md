@@ -163,3 +163,11 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Public counterpart: `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md`; paired documents are 376 lines each with normalized text parity verified.
 - CAR17 is author documentation review, not independent assurance. No tests, provider validation, legal review, fault injection, or implementation occurred.
 - ODR-001/002 remain conditional; CPR Lease A/B remains independently OPEN. Next evidence should prioritize dependency roots DEC-001..003 and DEC-008. Do not select architecture or authorize runtime by inference.
+
+
+## Failure Model & Durability Requirements 0.1.0 / CAR18 — 2026-12-19
+
+- Added `contracts/protocol/FAILURE-MODEL-AND-DURABILITY-REQUIREMENTS-0.1.0.md` (CWP-FMD-0.1.0), a 216-line architecture-neutral proposal covering data classes R1–R7, failure domains F1–F8 (process, host, disk/device, network partition, Availability Zone, regional disaster, operator/configuration, logical/application), ACK/durability boundaries, owner-selected RPO/RTO, recovery/idempotency, degraded modes, backup/restore, security/privacy, and an evidence package.
+- Added `memory/AUDITS/2026-12-19-failure-model-durability-cross-audit.md` (CWP-CAR18-2026-12-19-001). CAR18: PASS WITH OPEN GATES; documentation-level author cross-audit only, not independent assurance or proof of failure tolerance.
+- Public/private documents are 216 lines each; normalized text parity verified. No failure tolerance, numeric RPO/RTO/SLO, ACK contract, storage/replication topology, quorum, backup policy, or provider selected. All owner parameters remain OPEN.
+- ODR-001 Model A and ODR-002 Alternative A remain OWNER-SELECTED — CONDITIONAL; DRL-DEC-001..012 remain OPEN; CPR Lease terminalization A/B remains independently OPEN. No tests, fault injection, restore rehearsal, runtime, workflow, credentials, infrastructure, production, main changes, or merge.
