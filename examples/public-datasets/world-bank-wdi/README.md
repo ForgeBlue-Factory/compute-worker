@@ -3,6 +3,10 @@
 Status: CANDIDATE SOURCE — NOT APPROVED FOR PUBLIC WORKER DISPATCH
 Date: 2026-12-20
 
+## Proposed bounded slice
+
+See `CANDIDATE-SLICE-0.1.0.md` for the proposed indicators, aggregate geography codes, and 2000–2020 analysis window. The slice is not approved and its coverage and licensing remain to be verified.
+
 ## Candidate source
 
 World Bank World Development Indicators (WDI):
