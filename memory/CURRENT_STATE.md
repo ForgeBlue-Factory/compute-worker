@@ -63,3 +63,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added public-safe author adversarial review `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.2-review.md` (CWP-CAR5-2026-12-19-001). CAR4 is resolved at proposal level only. Five new validation/design findings remain OPEN: timestamp parser/skew, network enforcement, immutable registry binding, lease-consumption availability trade-off, and task-runtime exit semantics.
 - Existing PDR, schemas, and vectors remain unchanged. No validator, crypto, cross-language digest, clock, network, replay, resource, artifact, or runtime tests were run. CAR3/AR2 remain open.
 - NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
+
+
+## Canonical protocol resolution 0.1.3 — 2026-12-19
+
+- Added `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.3.md` (CWP-CPR-0.1.3), PROPOSED — NOT FROZEN.
+- The proposal fixes UTC whole-second timestamp syntax while leaving trusted-clock uncertainty/skew unresolved; binds registry ID/version/snapshot and entry digests; makes NETWORK_NONE_V1 the initial no-egress profile; separates PROCESS_V1 and NON_PROCESS_V1 through immutable outcome adapters; and specifies authenticated attempt-bound Lease terminalization.
+- Added `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.3-review.md` (CWP-CAR6-2026-12-19-001). One HIGH and four MEDIUM findings remain OPEN: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotency/quarantine, and closed outcome-adapter contract.
+- Existing PDR, schemas, and vectors remain unchanged. No executable validation, clock, registry, revocation, lease, artifact, network, or runtime tests were run. CAR3/AR2 remain open; CAR5-001 partially open and CAR5-004 subject to owner acceptance.
+- NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
