@@ -52,3 +52,8 @@ Created `memory/AUDITS/2026-12-19-controller-time-assurance-cross-audit.md` (CWP
 ## 2026-12-19 — Result receipt boundary proposal
 
 Created the proposed Result Receipt Boundary Specification 0.1.0 and CAR10 cross-audit in this repository's working branch. It keeps both receipt-boundary models unselected, does not choose TIME_UNSAFE Lease semantics or ACTIVE-attempt behavior, and preserves CPR Lease Option A/B as an owner gate. No schemas, vectors, runtime, workflow, credentials, infrastructure, or main changes.
+
+
+## 2026-12-19 — Receipt boundary owner decision brief
+
+Created CWP-ODR-0.1.0 and CWP-CAR11-2026-12-19-001 on the public working branch. Six decisions remain OPEN; recommendations are advisory only. Lease A/B remains separate. No protocol, schema, vector, worker/runtime, workflow, credential, infrastructure, production, settings, or main change.
