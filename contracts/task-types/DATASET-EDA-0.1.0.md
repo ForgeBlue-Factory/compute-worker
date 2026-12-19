@@ -18,8 +18,7 @@ No URL, credential, remote reference, shell command, executable notebook, or arb
 
 ## Preconditions
 
-- Controller verifies the source/license/privacy review and binds approval to exact input digest.
-- PUBLIC_DERIVED remains ineligible for public dispatch until owner-approved policy explicitly permits it.
+- Controller must verify source/license/privacy review and bind approval to the exact input digest. PUBLIC_DERIVED is not approved for public-worker dispatch in this pilot unless an explicit, attributable project-level eligibility decision is recorded. The task type does not itself grant eligibility.
 - Task envelope and attempt-scoped grant are independently authenticated and verified by the controller/worker boundary as eventually specified by the canonical protocol.
 - Input and profile are within approved resource ceilings.
 - Worker runtime has no network egress.
