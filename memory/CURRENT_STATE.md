@@ -88,3 +88,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-controller-time-assurance-profile-review.md` (CWP-CAR8-2026-12-19-001), an author adversarial review. Five findings remain OPEN: source independence/selection (HIGH), measured uncertainty budget (HIGH), executable UTC/monotonic recovery (MEDIUM), coordinated adoption of interval deadline semantics (MEDIUM), and time degradation during ACTIVE attempts (MEDIUM).
 - This is requirements decomposition only. No time source, NTS client, clock, monitoring, infrastructure, or runtime was configured or tested. No numeric uncertainty, source count, polling interval, holdover duration, or provider was selected.
 - CPR 0.1.4, PDR, schemas, and vectors remain unchanged. Trusted-time deployment gate remains OPEN; NO-GO for protocol freeze and time-sensitive execution. Lease terminalization Option A/B remains a separate explicit owner decision.
+
+
+## Controller time assurance cross-audit — 2026-12-19
+
+- Added `memory/AUDITS/2026-12-19-controller-time-assurance-cross-audit.md` (CWP-CAR9-2026-12-19-001). Private/public time-assurance profiles were compared across 148 lines after normalizing repository-specific IDs and scope header: zero substantive text differences. Public profile text scan found no private identifiers or obvious confidential/internal markers.
+- CAR9-002 MEDIUM OPEN: authoritative result-receipt timestamp capture point is ambiguous (ingress versus durable transaction).
+- CAR9-003 HIGH OPEN: time-unsafe authenticated result submission and Lease terminalization must be resolved atomically; do not infer Lease Option A/B.
+- CAR9-004 MEDIUM OPEN: behavior of ACTIVE attempts during time degradation remains unspecified.
+- CAR9-001 is PASS at document parity level only. CAR8-001 through CAR8-005 remain OPEN. No clock/NTS/runtime/infrastructure or tests were configured/executed; CPR, PDR, schemas, and vectors unchanged.
