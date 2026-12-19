@@ -7,3 +7,5 @@ Audit reports are append-only and must identify target commit/tree, scope, exclu
 - 2026-12-19 — Public canonical protocol proposal (CWP-CPS-0.1.0): `../protocol/PROTOCOL-CANONICAL-SPECIFICATION-0.1.0.md`. Proposed design only; not an audit, approval, or finding closure.
 
 Public audit reports must not reveal private control-plane implementation details, credentials, internal endpoints, or confidential evidence. Self-review must be labeled as self-review, not independent assurance.
+
+- 2026-12-19 — Public canonical protocol cross-audit (CWP-CAR3-2026-12-19-001): `2026-12-19-canonical-protocol-cross-audit.md`. Six additional findings (4 HIGH, 2 MEDIUM) remain OPEN; no schema approval or finding closure.
