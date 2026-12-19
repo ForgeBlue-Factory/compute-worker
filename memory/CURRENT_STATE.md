@@ -10,40 +10,25 @@ Last updated: 2026-12-19
 - Draft PR: https://github.com/ForgeBlue-Factory/compute-worker/pull/1
 - Initial public contract audit: memory/AUDITS/2026-12-19-contract-compatibility-audit.md.
 - Adversarial second-pass review: memory/AUDITS/2026-12-19-adversarial-contract-review.md (CWP-AR2-2026-12-19-001).
-- Proposed protocol decision: contracts/protocol/PDR-001-TASK-GRANT.md.
-- Decision W-005 is PROPOSED, not accepted.
-- Draft task, grant, and result schemas are in contracts/schemas/.
-- Synthetic draft vectors are in contracts/test-vectors/.
+- Proposed PDR-001; W-005 remains PROPOSED.
+- Draft task, grant, and result schemas: contracts/schemas/; synthetic draft vectors: contracts/test-vectors/.
 
-## Scope
+## Scope and security posture
 
-Public worker interface, documentation, synthetic examples, versioned task/result contract design, and public-safe audit evidence.
+Public worker interface, documentation, synthetic examples, versioned task/result contract design, and public-safe audit evidence. Worker is not a policy authority. Inputs and outputs are untrusted. No secrets, private data, private-storage access, private endpoints, or internal operational evidence belong here. Unknown task types must be rejected. Task envelopes are descriptive, not authorization proofs. A separately verifiable least-privilege grant and one-attempt lease are required before runtime implementation. Worker identity/provenance remains a claim absent an independent trust root.
 
-## Security posture
-
-- Worker is not a policy authority.
-- Inputs and outputs are untrusted.
-- No secrets or private data belong in this repository.
-- No direct private-storage access is part of the public worker contract.
-- Unknown or unsupported task types must be rejected.
-- Task envelopes are descriptive data, not authorization proofs.
-- A separately verifiable, least-privilege execution grant and one-attempt lease are required before runtime implementation.
-- task_id remains stable across retries; attempt_id and lease_id are unique per attempt.
-- Candidate JWS Compact + EdDSA/Ed25519 is under review only; no cryptographic profile is frozen.
-- Worker-supplied identity and provenance are claims unless independently verified.
-- Schemas define structural shapes only; no Draft 2020-12 validator, cryptographic verifier, replay-state service, sandbox, or artifact-transfer test has been executed.
-- Synthetic vectors include a deliberately invalid cryptographic placeholder and are not security tests.
+No Draft 2020-12 validator, cryptographic verifier, replay-state service, sandbox, or artifact-transfer test has been executed. Synthetic vectors include a deliberately invalid cryptographic placeholder and are not security tests.
 
 ## Current audit disposition
 
-The second-pass author review recorded nine OPEN findings shared with the private control-plane contracts: schema reference resolution, JWS serialization model, PDR/schema field drift, incomplete resource ceilings, UTC/time validation, digest preimage/canonicalization, task/input identity, result/artifact invariants, and non-executable vectors.
+Nine CWP-AR2 findings remain OPEN: schema reference resolution, JWS transport/payload ambiguity, PDR/schema field drift, incomplete resource ceilings, UTC/time validation, digest preimage/canonicalization, task/input identity, result/artifact invariants, and non-executable vectors. The review is adversarial author review, not independent assurance. No schema or protocol decision is approved.
 
-This is an adversarial author review, not independent third-party assurance. No schema or protocol decision is approved.
+## Canonical public protocol proposal — 2026-12-19
 
-## Open gates
+- Added `contracts/protocol/PROTOCOL-CANONICAL-SPECIFICATION-0.1.0.md` (CWP-CPS-0.1.0), PROPOSED — NOT FROZEN.
+- The public-safe proposal aligns shared field names and semantics; separates claims from JWS transport; defines proposed digest preimages, local schema resolution, strict UTC/time rules, resource dimensions, task registry, one-attempt semantics, result/artifact validation, layered machine-readable vectors, and public/private compatibility boundaries.
+- JOSE profile, numeric ceilings, TTL/skew, schema namespace, lease state machine, and artifact policy remain undecided. Existing schemas, vectors, and PDR remain unchanged. All nine CWP-AR2 findings remain OPEN.
 
-All CWP-AR2 findings remain OPEN. Independent cryptographic review, key lifecycle, strict parsing, anti-replay, lease binding, independent provenance, resource enforcement, artifact validation, canonicalization, and time semantics remain unresolved. PDR-001 and W-005 are PROPOSED; schemas and vectors are DRAFT / NOT FROZEN.
+## Non-implementation boundary
 
-## Not implemented or verified
-
-No executable worker, workflow, runner, dispatch endpoint, secret, Vault integration, relay, or infrastructure is provisioned. Security requirements are not runtime-enforced or independently tested.
+No executable worker, workflow, runner, dispatch endpoint, secret, Vault integration, relay, or infrastructure is provisioned. Security requirements are not runtime-enforced or independently tested. Separate authorization is required for implementation.
