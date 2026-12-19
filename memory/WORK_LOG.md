@@ -47,3 +47,8 @@
 ## 2026-12-19 — Controller time assurance cross-audit
 
 Created `memory/AUDITS/2026-12-19-controller-time-assurance-cross-audit.md` (CWP-CAR9-2026-12-19-001). Compared private/public time profiles; 148 lines each and zero substantive text differences after identifier/scope normalization. Public text scan returned no private/confidential/internal markers. Added CAR9-002 (MEDIUM: ingress-vs-transaction receipt instant), CAR9-003 (HIGH: time-unsafe submission vs Lease terminalization), and CAR9-004 (MEDIUM: ACTIVE attempt degradation behavior), all OPEN. CAR9-001 parity check PASS. No implementation, runtime, clock, NTS client, or tests.
+
+
+## 2026-12-19 — Result receipt boundary proposal
+
+Created the proposed Result Receipt Boundary Specification 0.1.0 and CAR10 cross-audit in this repository's working branch. It keeps both receipt-boundary models unselected, does not choose TIME_UNSAFE Lease semantics or ACTIVE-attempt behavior, and preserves CPR Lease Option A/B as an owner gate. No schemas, vectors, runtime, workflow, credentials, infrastructure, or main changes.
