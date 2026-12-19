@@ -1,7 +1,7 @@
 # Result Receipt Boundary — Owner Decision Brief 0.1.0
 
 - Decision brief: CWP-ODR-0.1.0
-- Status: FOR OWNER REVIEW — NO DECISIONS ACCEPTED
+- Status: ODR-001 OWNER-SELECTED — CONDITIONAL; ODR-002..006 OPEN
 - Date: 2026-12-19
 - Scope: Public worker shared-contract decision brief
 - Inputs: Result Receipt Boundary Specification 0.1.0; CPR 0.1.4; Controller Time Assurance Profile 0.1.0; CAR8; CAR9; CAR10
@@ -14,14 +14,14 @@ Present the remaining receipt-boundary choices in a compact, decision-oriented f
 
 | Decision | Options | Advisory recommendation | State |
 |---|---|---|---|
-| ODR-001 / RRB-001: authoritative receipt boundary | A durable authenticated-ingress ledger; B transaction timestamp | A, if durable append-before-ack and recovery can be proven; otherwise defer rather than claim ingress-time semantics | OPEN |
+| ODR-001 / RRB-001: authoritative receipt boundary | A durable authenticated-ingress ledger; B transaction timestamp | A, conditional on demonstrated append-before-ack durability and recovery | OWNER-SELECTED — CONDITIONAL |
 | ODR-002 / RRB-002: TIME_UNSAFE submission | quarantine/no Lease mutation; durable receipt/deferred decision; explicit conservative consumption | Durable evidence + quarantine + deferred Lease decision, with replay lock and post-recovery reconciliation; do not mutate Lease until policy is explicit | OPEN |
 | ODR-003 / RRB-003: uncertainty interval straddles deadline | treat late; defer/ambiguous; conservative acceptance | Defer as AMBIGUOUS and fail closed for acceptance/promotion; do not label it definitely late or timely | OPEN |
 | ODR-004 / RRB-004: ACTIVE attempt during time degradation | pause; continue bounded; cancel | Block new activations; preserve existing attempt under an explicitly bounded safe policy only if local limits remain enforceable, otherwise cancel; requires operational threat analysis | OPEN |
 | ODR-005 / RRB-005: recovery model | single-store transaction; durable ledger + reconciliation; other | Prefer single transactional authority where feasible; if stores differ, require idempotent reconciliation/outbox with explicit crash matrix and no false atomicity claims | OPEN |
 | ODR-006 / RRB-006: retention/audit | bounded metadata and artifact retention; indefinite; policy tiers | Separate receipt metadata from artifact bytes; define purpose-based retention, access control, deletion, and legal hold before implementation | OPEN |
 
-Recommendations do not select options. No decision is accepted by the existence of this table.
+Recommendations do not select options. ODR-001 is selected only by the explicit owner decision recorded below; all other items remain open.
 
 ## 3. Decision detail and consequences
 
@@ -37,7 +37,7 @@ Recommendations do not select options. No decision is accepted by the existence 
 - Makes queue/lock delay part of the effective receipt boundary and may classify an earlier network arrival as late.
 - Requires exact database timestamp semantics and clock assurance.
 
-**Decision condition:** select A only if durability-before-ack and crash recovery are demonstrated in a future implementation review. Otherwise B may be more honest and simpler, but its queue/transaction-delay semantics must be accepted.
+**Owner decision (2026-12-19): Model A selected conditionally.** The selection does not waive the requirement to demonstrate durability-before-ack and crash recovery before implementation or protocol freeze. If those properties cannot be demonstrated, stop and return to the owner rather than silently substituting Model B.
 
 ### ODR-002 — TIME_UNSAFE submission
 
@@ -92,3 +92,12 @@ Also record the decision date, rationale, risk acceptance, and any conditions. S
 ## 7. No-change boundary
 
 This brief does not change PDR-001, CPR 0.1.4, TAP 0.1.0, schemas, vectors, runtime, workflows, credentials, infrastructure, production, repository settings, or main. It does not close CAR8/CAR9/CAR10 findings and does not authorize implementation or merge.
+
+
+## Owner decision record — ODR-001 (2026-12-19)
+
+- **Owner selection: Model A — durable authenticated-ingress receipt ledger.** This is an explicit selection of the receipt-boundary model, not proof that its implementation prerequisites have been met.
+- **Condition precedent:** before any implementation or protocol freeze, demonstrate durable append-before-ack semantics, unique receipt identity, exact authenticated-byte binding, failover behavior, crash recovery, idempotent reconciliation with Lease/outbox state, and retention/access controls. A volatile in-memory timestamp is insufficient.
+- **Operational consequence:** the authoritative receipt event is the durable authenticated-ingress ledger record, not later queue dequeue or database transaction time. The exact timestamp/uncertainty semantics and atomic relationship to Lease disposition still require specification and evidence.
+- **Status:** OWNER-SELECTED — CONDITIONAL; implementation gate remains OPEN. This selection does not accept ODR-002..006, CPR Lease terminalization Option A/B, or any runtime/implementation authorization.
+- **Decision basis:** preserve authenticated ingress ordering across queue/transaction delay, subject to proving durability and recovery rather than assuming them.
