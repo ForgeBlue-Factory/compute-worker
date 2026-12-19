@@ -40,3 +40,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Six additional findings: 4 HIGH, 2 MEDIUM. Main issues: shared public/private contract parity; expiry versus delayed result delivery; exact digest JSON shapes; resource field/unit migration and destination set semantics; result-status/artifact decision table; and mismatch between proposed claims/JWS transport and current public schemas.
 - These findings do not close the nine CWP-AR2 findings. CWP-CPS-0.1.0 remains PROPOSED — NOT FROZEN; PDR, schemas, and vectors remain drafts.
 - No schema, PDR, vector, or runtime changes were made. NO-GO for schema freeze and implementation.
+
+## Public canonical protocol resolution proposal — 0.1.1
+
+- Added contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md (CWP-CPR-0.1.1), PROPOSED — NOT FROZEN.
+- The public resolution adds shared/private/worker parity boundaries; illustrative Task, claims-only Grant, JWS transport, digest and Result shapes; resource migration and destination-set subset semantics; separate start, execution, expiry and result-receipt deadlines; worker-visible lease/result behavior; artifact preflight; and coordinated migration requirements.
+- Added memory/AUDITS/2026-12-19-canonical-protocol-resolution-audit.md (CWP-CAR4-2026-12-19-001). Four findings remain OPEN: deadline source/binding (HIGH), digest encoding/order (HIGH), resource applicability/destination identity (MEDIUM), and status-dependent result constraints (MEDIUM).
+- CAR3 and AR2 findings remain open. Existing PDR, schemas, and vectors are unchanged. No validator, crypto, replay, resource, artifact, or runtime tests were run.
+- NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
