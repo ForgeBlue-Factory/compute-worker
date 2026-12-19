@@ -20,7 +20,7 @@
 | CAR17-008 | Identity/fingerprint correctness | PASS WITH OPEN GATES | Exact-byte binding and identity separation required; exact preimage remains open. |
 | CAR17-009 | Topology/replication neutrality | PASS | No database, provider, quorum, or replication mode selected. |
 | CAR17-010 | Security, privacy, and operations | PASS WITH OPEN GATES | Proof needs captured; policy values and independent evidence remain open. |
-| CAR17-011 | Public/private parity | PENDING | Verify paired documents after creation and normalization. |
+| CAR17-011 | Public/private parity | PASS | Both paired decision records contain 376 lines; normalized text is identical after repository-specific ID and scope normalization. |
 | CAR17-012 | No accidental normative/implementation change | PASS | No schema, protocol, vector, runtime, workflow, credential, infrastructure, or production change. |
 | CAR17-013 | Independent evidence | OPEN | No tests, fault injection, provider validation, legal review, or independent assessment performed. |
 
