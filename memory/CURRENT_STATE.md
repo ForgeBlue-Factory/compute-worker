@@ -72,3 +72,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.3-review.md` (CWP-CAR6-2026-12-19-001). One HIGH and four MEDIUM findings remain OPEN: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotency/quarantine, and closed outcome-adapter contract.
 - Existing PDR, schemas, and vectors remain unchanged. No executable validation, clock, registry, revocation, lease, artifact, network, or runtime tests were run. CAR3/AR2 remain open; CAR5-001 partially open and CAR5-004 subject to owner acceptance.
 - NO-GO for protocol acceptance, schema freeze, worker implementation, or execution. No workflow, runner, dispatch, credential, secret, key, Vault, relay, infrastructure, settings change, or merge.
+
+
+## Canonical protocol resolution 0.1.4 — 2026-12-19
+
+- Added `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.4.md` (CWP-CPR-0.1.4), PROPOSED — NOT FROZEN.
+- Added `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.4-review.md` (CWP-CAR7-2026-12-19-001): four CAR6 design gaps addressed at proposal level; two gates remain OPEN (HIGH trusted-clock assurance; MEDIUM owner Lease terminalization choice).
+- JCS registry format, online activation/revocation, atomic submission/outbox/quarantine, and declarative adapter are specified but not implemented or executable-tested. Existing PDR/schemas/vectors unchanged.
+- NO-GO for protocol acceptance, schema freeze, and worker implementation. No runtime/workflow/runner/dispatch/credential/key/Vault/relay/infra/production/settings/merge work.
