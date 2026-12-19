@@ -32,3 +32,11 @@ Nine CWP-AR2 findings remain OPEN: schema reference resolution, JWS transport/pa
 ## Non-implementation boundary
 
 No executable worker, workflow, runner, dispatch endpoint, secret, Vault integration, relay, or infrastructure is provisioned. Security requirements are not runtime-enforced or independently tested. Separate authorization is required for implementation.
+
+
+## Canonical protocol cross-audit — 2026-12-19
+
+- Added `memory/AUDITS/2026-12-19-canonical-protocol-cross-audit.md` (CWP-CAR3-2026-12-19-001).
+- Six additional findings: 4 HIGH, 2 MEDIUM. Main issues: shared public/private contract parity; expiry versus delayed result delivery; exact digest JSON shapes; resource field/unit migration and destination set semantics; result-status/artifact decision table; and mismatch between proposed claims/JWS transport and current public schemas.
+- These findings do not close the nine CWP-AR2 findings. CWP-CPS-0.1.0 remains PROPOSED — NOT FROZEN; PDR, schemas, and vectors remain drafts.
+- No schema, PDR, vector, or runtime changes were made. NO-GO for schema freeze and implementation.
