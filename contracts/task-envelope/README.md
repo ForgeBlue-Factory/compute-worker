@@ -25,3 +25,7 @@ Reject missing/invalid IDs, unsupported protocol versions, non-public-safe class
 ## Security boundary
 
 The worker is untrusted from the control plane's perspective. The envelope cannot authorize itself, widen capabilities, extend a lease, or alter the grant. No private control-plane credentials, endpoints, or storage access belong in this public contract.
+
+## Test vectors
+
+See [synthetic contract vectors](../test-vectors/contract-test-vectors.json) and [their scope notes](../test-vectors/README.md). These are draft structural/semantic cases only, not cryptographic or runtime tests.
