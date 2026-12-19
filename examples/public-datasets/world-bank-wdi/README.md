@@ -3,34 +3,37 @@
 Status: CANDIDATE SOURCE — NOT APPROVED FOR PUBLIC WORKER DISPATCH
 Date: 2026-12-20
 
-## Proposed bounded slice
+## Current candidate scope
 
-See `CANDIDATE-SLICE-0.1.0.md` for the proposed indicators, aggregate geography codes, and 2000–2020 analysis window. The slice is not approved and its coverage and licensing remain to be verified.
+The owner selected WDI-DATA-001 option B: ACCEPT WITH MODIFICATIONS. The current proposed scope is CANDIDATE-SLICE-0.1.1.md. It retains five indicator codes, eight World Bank aggregate geography candidates, and 2000–2020 as a query bound, while requiring independent per-indicator source, license, attribution, coverage, privacy and approval gates.
+
+CANDIDATE-SLICE-0.1.0.md is the superseded historical proposal. Use 0.1.1 for current candidate-scope review.
 
 ## Candidate source
 
 World Bank World Development Indicators (WDI):
 https://databank.worldbank.org/source/world-development-indicators
 
-Potentially useful dimensions for a general exploratory analysis include population, GDP per capita, life expectancy, CO2 emissions, and unemployment. The exact indicators, country set, years, release, and source files have not been selected.
+## Licensing and provenance
 
-## Important licensing note
+Do not assume every item exposed through the WDI catalog has identical licensing. The World Bank's CC BY 4.0 default applies to World Bank-produced open datasets, while third-party indicators may have additional or different terms. All five candidate indicators remain RIGHTS_REVIEW_REQUIRED until exact source-specific rights and attribution evidence is captured.
 
-Do not assume every item exposed through the WDI catalog has identical licensing. Confirm the applicable license and attribution for each selected dataset/indicator and identify third-party exceptions. Preserve the exact license evidence and source attribution in the intake record.
+See the private review only through the private Control Plane repository. Public-facing evidence must not expose private repository paths or internal details.
 
-## Classification gate
+## Classification and dispatch gate
 
-A public-source dataset is expected to be PUBLIC_DERIVED, not PUBLIC_SYNTHETIC. Public-worker dispatch eligibility for PUBLIC_DERIVED data has not been approved for this pilot. This example documents a candidate only; it does not authorize download, processing, or public-worker execution.
+The candidate remains PUBLIC_DERIVED, not PUBLIC_SYNTHETIC. WDI-ELIG-001 Option B is conditional and not effective. The current workload policy's default-deny behavior remains in force. The manifest must remain CANDIDATE_NOT_APPROVED and public_worker_dispatch_eligible=false until a separately approved policy amendment and dataset-specific approval are effective.
 
-## Required intake evidence
+## Data quality constraints
 
-See the private Dataset Intake and Licensing Profile. Public-facing evidence must include the exact dataset identity, version/retrieval date, selected indicators, license reference, source attribution, file digest, byte size, and transformation history. Do not commit the downloaded dataset itself unless a separate owner-approved repository/data licensing review authorizes it.
+Preserve missing values. No imputation, gap filling, interpolation, carry-forward or silent substitution. Preserve source values, units, footnotes and methodological breaks. Coverage must be measured from a pinned snapshot before any dataset approval.
+
+## Current decision and audit
+
+- Owner decision: docs/pilots/data-analysis/WDI-DATA-001-DECISION-0.1.0.md
+- Revised candidate slice: CANDIDATE-SLICE-0.1.1.md
+- Cross-review: memory/AUDITS/2026-12-20-wdi-revised-scope-cross-audit.md (CAR26)
 
 ## No execution
 
-No WDI dataset was downloaded, analyzed, or added to this repository as part of this document.
-
-
-## Revised candidate scope 0.1.1
-
-The owner selected WDI-DATA-001 option B (accept with modifications). See CANDIDATE-SLICE-0.1.1.md for the revised per-indicator source, license, attribution, coverage and privacy gates, plus missing-value preservation/no-imputation requirements. The earlier 0.1.0 remains historical. This remains a candidate only: no data artifact is approved, no data values were retrieved, and public-worker dispatch remains blocked. See docs/pilots/data-analysis/WDI-DATA-001-DECISION-0.1.0.md and memory/AUDITS/2026-12-20-wdi-revised-scope-cross-audit.md (CAR26).
+No WDI dataset values or bulk file were downloaded, no coverage analysis was run, and no artifact or digest was created. This candidate does not register an executable task or authorize data retrieval, processing, runtime, workflow, runner, dispatch, or infrastructure.
