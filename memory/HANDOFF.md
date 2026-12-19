@@ -82,3 +82,11 @@ CAR6-002 through CAR6-005 are addressed at proposal level: RFC 8785 JCS registry
 Existing PDR/schemas/vectors are unchanged. No executable JCS, clock, activation, revocation, transaction, artifact, or adapter tests. NO-GO for protocol acceptance/schema freeze/worker implementation.
 
 Next: obtain explicit owner decision on Lease terminalization; specify and independently review trusted-clock deployment assurance; then create executable cross-language vectors and validators. Only after that, cross-audit public/private parity and prepare coordinated PDR/schema/vector migration for separate approval.
+
+
+## Controller time assurance profile 0.1.0 — 2026-12-19
+
+- Added `contracts/protocol/CONTROLLER-TIME-ASSURANCE-PROFILE-0.1.0.md` (CWP-TAP-0.1.0), PROPOSED — NOT FROZEN. It decomposes the trusted-controller-clock gate into source independence, authenticated synchronization, uncertainty budgeting, UTC/monotonic correlation, conservative deadline intervals, discontinuity handling, monitoring, recovery, and deployment evidence requirements.
+- Added `memory/AUDITS/2026-12-19-controller-time-assurance-profile-review.md` (CWP-CAR8-2026-12-19-001), an author adversarial review. Five findings remain OPEN: source independence/selection (HIGH), measured uncertainty budget (HIGH), executable UTC/monotonic recovery (MEDIUM), coordinated adoption of interval deadline semantics (MEDIUM), and time degradation during ACTIVE attempts (MEDIUM).
+- This is requirements decomposition only. No time source, NTS client, clock, monitoring, infrastructure, or runtime was configured or tested. No numeric uncertainty, source count, polling interval, holdover duration, or provider was selected.
+- CPR 0.1.4, PDR, schemas, and vectors remain unchanged. Trusted-time deployment gate remains OPEN; NO-GO for protocol freeze and time-sensitive execution. Lease terminalization Option A/B remains a separate explicit owner decision.
