@@ -70,3 +70,15 @@ The proposal fixes UTC whole-second timestamp syntax (but not the trusted-clock/
 CAR6 records one HIGH and four MEDIUM OPEN findings: trusted-clock uncertainty, registry package framing, revocation freshness, atomic idempotency/quarantine, and closed outcome-adapter contract. The initial no-egress profile is a design constraint, not tested enforcement. Lease terminalization remains an owner-acceptance gate. Existing PDR/schemas/vectors remain unchanged. NO-GO for protocol acceptance, schema freeze, and worker implementation.
 
 Next: resolve the CAR6 gates with a deterministic registry package format, trusted-time contract, revocation freshness model, atomic state/outbox design, and declarative outcome adapter schema; then cross-audit public/private parity before proposing coordinated PDR/schema/vector migration.
+
+
+## Latest stage: public canonical protocol resolution 0.1.4
+
+Resolution: `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.4.md` (CWP-CPR-0.1.4), PROPOSED — NOT FROZEN.
+Audit: `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.4-review.md` (CWP-CAR7-2026-12-19-001).
+
+CAR6-002 through CAR6-005 are addressed at proposal level: RFC 8785 JCS registry package and exact digest rules; controller-authoritative online activation/revocation; linearizable idempotent Lease submission with quarantine-first artifact staging and durable outbox; closed declarative outcome adapters. CAR6-001 remains partially open: trusted controller clock assurance. Lease terminalization Option A versus B remains an owner acceptance gate.
+
+Existing PDR/schemas/vectors are unchanged. No executable JCS, clock, activation, revocation, transaction, artifact, or adapter tests. NO-GO for protocol acceptance/schema freeze/worker implementation.
+
+Next: obtain explicit owner decision on Lease terminalization; specify and independently review trusted-clock deployment assurance; then create executable cross-language vectors and validators. Only after that, cross-audit public/private parity and prepare coordinated PDR/schema/vector migration for separate approval.
