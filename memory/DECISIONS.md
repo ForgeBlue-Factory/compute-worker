@@ -61,3 +61,12 @@ Date: 2026-12-19
 Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.3.md
 
 Propose whole-second UTC timestamp syntax; immutable registry and task-entry digest binding; NETWORK_NONE_V1 as the initial no-egress profile; registry-bound PROCESS_V1/NON_PROCESS_V1 outcomes; and a one-attempt Lease rule distinguishing authenticated attempt-bound submissions from unbound traffic. Trusted-clock uncertainty, registry packaging, revocation freshness, atomic idempotency/quarantine, and outcome-adapter closure remain open. No PDR/schema/vector is accepted or changed and no worker implementation is authorized.
+
+
+## W-009 — Public canonical protocol resolution 0.1.4
+
+Status: PROPOSED
+Date: 2026-12-19
+Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.4.md
+
+Propose RFC 8785 JCS canonical registry snapshots and entry digests; controller-authoritative online activation and revocation ordering; crash-safe idempotent Lease submission with quarantine-first artifacts and transactional outbox; and a closed declarative outcome adapter. Trusted controller clock assurance remains HIGH OPEN. Lease terminalization Option A versus Option B requires explicit owner acceptance (MEDIUM OPEN). Existing PDR/schemas/vectors remain unchanged; no worker implementation authorized.
