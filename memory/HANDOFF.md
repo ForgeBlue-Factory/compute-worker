@@ -154,3 +154,12 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Public counterpart: `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md`; paired text parity verified after normalization.
 - CAR16 is a documentation-level author cross-review only. No fault injection, restore rehearsal, independent security review, or runtime test was performed.
 - ODR-001 Model A and ODR-002 Alternative A remain conditional. CPR Lease terminalization A/B remains separately OPEN. Next step: resolve DRL-DEC-001..012 with explicit evidence/owner choices before normative protocol or implementation planning. Do not select storage topology or authorize runtime by inference.
+
+
+## Latest handoff — Durable Receipt Ledger Decision Record 0.1.0
+
+- Read `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md` and CAR17 at `memory/AUDITS/2026-12-19-durable-receipt-ledger-decision-record-cross-audit.md`.
+- The record decomposes DRL-DEC-001..012 into options, evaluation criteria, risks, proof requirements, dependencies, and explicit owner disposition. Every decision remains OPEN; all recommendations are non-binding.
+- Public counterpart: `contracts/protocol/DURABLE-RECEIPT-LEDGER-DECISION-RECORD-0.1.0.md`; paired documents are 376 lines each with normalized text parity verified.
+- CAR17 is author documentation review, not independent assurance. No tests, provider validation, legal review, fault injection, or implementation occurred.
+- ODR-001/002 remain conditional; CPR Lease A/B remains independently OPEN. Next evidence should prioritize dependency roots DEC-001..003 and DEC-008. Do not select architecture or authorize runtime by inference.
