@@ -44,7 +44,7 @@ Retain the proposed World Bank aggregate codes as candidates:
 - EAS — East Asia & Pacific
 - ECS — Europe & Central Asia
 - LCN — Latin America & Caribbean
-- MNA — Middle East & North Africa
+- MNA — Middle East, North Africa, Afghanistan & Pakistan (excluding high income)
 - NAC — North America
 - SAS — South Asia
 - SSF — Sub-Saharan Africa
@@ -117,3 +117,14 @@ License status: UNVERIFIED pending series-level evidence.
 ## 9. Explicit non-actions
 
 No WDI dataset was downloaded, no data values were queried, no coverage analysis was run, no artifact or digest was created, and no dataset was approved. No policy activation, task registration, schema/protocol change, tests, runtime, workflow, runner, dispatch, credentials, infrastructure, production change, main-branch change or merge is authorized by this document.
+
+
+## 10. Coverage assessment addendum — 2026-12-20
+
+Read-only World Bank Indicators API v2 coverage check is recorded in `docs/pilots/data-analysis/WDI-COVERAGE-AND-MISSINGNESS-ASSESSMENT-0.1.0.md` (CWP-WDI-COV-0.1.0).
+
+Four source-2 indicators each returned 168/168 non-null annual observations for the eight aggregate codes and 2000–2020 window (672 rows total). `EN.ATM.CO2E.PC` is listed under archived source 57; the tested data endpoint returned API error 175 (indicator not found / may have been deleted or archived), so its coverage is unresolved. Do not silently drop or replace it.
+
+The official API defines MNA as “Middle East, North Africa, Afghanistan & Pakistan (excluding high income)”. The code has not changed; owner confirmation of this geographic meaning remains open.
+
+The four-series result does not prove country-level completeness or direct measurement. The full five-indicator candidate is not coverage-complete. Dataset approval and dispatch remain false. No bulk download, artifact, digest, local analysis, Worker execution or dispatch occurred.
