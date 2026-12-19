@@ -137,3 +137,11 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Do not classify timeliness or mutate/terminalize Lease at unsafe-time ingress. Preserve original clock evidence and reconcile after recovery using that evidence, not recovery time.
 - Replay reservation is separate from Lease consumption. CPR Lease terminalization Option A/B remains independently OPEN.
 - Review: `memory/AUDITS/2026-12-19-odr-002-owner-decision-recording-review.md` (CAR14). Durability, recovery, idempotency, revocation/deadline precedence, retention, and response semantics remain gates. No implementation/tests or runtime authorization.
+
+
+## Next handoff — ODR-002 requirements and acceptance (2026-12-19)
+
+- Read `contracts/protocol/ODR-002-REQUIREMENTS-AND-ACCEPTANCE-CRITERIA-0.1.0.md` and CAR15 audit at `memory/AUDITS/2026-12-19-odr-002-requirements-acceptance-cross-audit.md`.
+- Document contains FR-001..020, NFR/SEC requirements, AC-001..022, and a proposed 20-case test catalogue. All are proposed; no tests executed.
+- Review unresolved durability boundary, receipt identity/byte binding, replay reservation lifecycle, time evidence/interval semantics, recovery precedence, outbox atomicity, response contract, retention, quotas, and operator adjudication.
+- ODR-002 Alternative A remains OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization Option A/B remains independently OPEN. Do not infer either option or authorize runtime from this document.
