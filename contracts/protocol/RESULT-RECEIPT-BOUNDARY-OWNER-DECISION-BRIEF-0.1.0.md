@@ -1,0 +1,94 @@
+# Result Receipt Boundary — Owner Decision Brief 0.1.0
+
+- Decision brief: CWP-ODR-0.1.0
+- Status: FOR OWNER REVIEW — NO DECISIONS ACCEPTED
+- Date: 2026-12-19
+- Scope: Public worker shared-contract decision brief
+- Inputs: Result Receipt Boundary Specification 0.1.0; CPR 0.1.4; Controller Time Assurance Profile 0.1.0; CAR8; CAR9; CAR10
+
+## 1. Purpose
+
+Present the remaining receipt-boundary choices in a compact, decision-oriented format. This brief is not an approval, protocol amendment, or implementation authorization. All recommendations are advisory. The owner must explicitly accept, reject, or defer each item.
+
+## 2. Decision register
+
+| Decision | Options | Advisory recommendation | State |
+|---|---|---|---|
+| ODR-001 / RRB-001: authoritative receipt boundary | A durable authenticated-ingress ledger; B transaction timestamp | A, if durable append-before-ack and recovery can be proven; otherwise defer rather than claim ingress-time semantics | OPEN |
+| ODR-002 / RRB-002: TIME_UNSAFE submission | quarantine/no Lease mutation; durable receipt/deferred decision; explicit conservative consumption | Durable evidence + quarantine + deferred Lease decision, with replay lock and post-recovery reconciliation; do not mutate Lease until policy is explicit | OPEN |
+| ODR-003 / RRB-003: uncertainty interval straddles deadline | treat late; defer/ambiguous; conservative acceptance | Defer as AMBIGUOUS and fail closed for acceptance/promotion; do not label it definitely late or timely | OPEN |
+| ODR-004 / RRB-004: ACTIVE attempt during time degradation | pause; continue bounded; cancel | Block new activations; preserve existing attempt under an explicitly bounded safe policy only if local limits remain enforceable, otherwise cancel; requires operational threat analysis | OPEN |
+| ODR-005 / RRB-005: recovery model | single-store transaction; durable ledger + reconciliation; other | Prefer single transactional authority where feasible; if stores differ, require idempotent reconciliation/outbox with explicit crash matrix and no false atomicity claims | OPEN |
+| ODR-006 / RRB-006: retention/audit | bounded metadata and artifact retention; indefinite; policy tiers | Separate receipt metadata from artifact bytes; define purpose-based retention, access control, deletion, and legal hold before implementation | OPEN |
+
+Recommendations do not select options. No decision is accepted by the existence of this table.
+
+## 3. Decision detail and consequences
+
+### ODR-001 — receipt boundary
+
+**A: durable authenticated-ingress ledger**
+- Preserves the earliest authenticated Controller receipt event across queue and transaction delays.
+- Requires durable append before acknowledgement, unique receipt IDs, exact-byte binding, failover semantics, ledger retention, and reconciliation with Lease/outbox.
+- A volatile in-memory timestamp is not sufficient.
+
+**B: database transaction timestamp**
+- Simplifies a single-store atomic decision path.
+- Makes queue/lock delay part of the effective receipt boundary and may classify an earlier network arrival as late.
+- Requires exact database timestamp semantics and clock assurance.
+
+**Decision condition:** select A only if durability-before-ack and crash recovery are demonstrated in a future implementation review. Otherwise B may be more honest and simpler, but its queue/transaction-delay semantics must be accepted.
+
+### ODR-002 — TIME_UNSAFE submission
+
+A conservative proposal is to durably preserve authenticated evidence and quarantine bytes, but defer deadline and Lease disposition until trusted time recovers. This avoids silently consuming a Lease because the Controller clock is unsafe. It introduces unresolved replay, deadline-expiry-during-recovery, revocation, and duplicate-submission questions.
+
+This recommendation is not equivalent to CPR Lease Option A or B. The owner must separately decide whether a later semantic rejection consumes the Lease.
+
+### ODR-003 — interval crossing the exclusive deadline
+
+If the receipt uncertainty interval overlaps the deadline, the system cannot truthfully prove either timely or late receipt. The advisory default is a distinct AMBIGUOUS state, no result acceptance or artifact promotion, and explicit reconciliation/escalation. Do not silently convert ambiguity into a timestamp point estimate.
+
+### ODR-004 — ACTIVE attempt during TIME_UNSAFE
+
+New activations should remain blocked while time assurance is unsafe. Existing active work requires a separate safety analysis: pause/cancel may disrupt work; continue may violate deadlines or resource ceilings if enforcement depends on Controller time. Any continue policy must rely on independently enforceable bounded resource controls and must not authorize new work.
+
+### ODR-005 — atomicity and recovery
+
+Prefer one transactional authority for receipt disposition, Lease transition, and outbox intent where feasible. If receipt ledger and Lease database are separate, use explicit idempotent reconciliation with durable sequence IDs and a crash-recovery matrix. Never describe a multi-store workflow as atomic without a demonstrated protocol.
+
+### ODR-006 — retention
+
+Receipt metadata and submitted artifact bytes have different purposes and risk profiles. Define separate retention schedules, access roles, deletion semantics, auditability, and legal-hold behavior. Do not turn the receipt ledger into an indefinite artifact repository.
+
+## 4. Explicit independent decision: CPR Lease terminalization A/B
+
+This is not subsumed by ODR-002:
+- **Option A:** consume on first authenticated attempt-bound submission; stronger anti-replacement semantics, higher availability/DoS risk.
+- **Option B:** consume only after bounded pre-validation; lower accidental consumption risk, greater parser/race complexity.
+
+**Owner choice: NOT MADE.** No option is implied by any recommendation in this brief.
+
+## 5. Required owner response format
+
+For each ODR item, the owner should state one of:
+- ACCEPT the advisory recommendation;
+- SELECT a different listed option (identify it);
+- DEFER pending named evidence;
+- REJECT with rationale.
+
+Also record the decision date, rationale, risk acceptance, and any conditions. Silence or continuation of work is not approval.
+
+## 6. Evidence required before implementation
+
+- Durable receipt semantics and failure-before-ack proof for Model A, or explicit transaction-boundary semantics for Model B.
+- Trusted-time uncertainty budget, source independence, holdover, and TIME_UNSAFE transition/recovery evidence.
+- Executable tests for deadline interval boundaries, duplicates, concurrent submissions, crash points, revocation races, and recovery.
+- Lease A/B decision and abuse/availability analysis.
+- ACTIVE-attempt cancellation/pause/continue semantics and worker-visible contract.
+- Retention, privacy, access-control, and artifact quarantine/promotion rules.
+- Independent security review and separate authorization for runtime/infrastructure work.
+
+## 7. No-change boundary
+
+This brief does not change PDR-001, CPR 0.1.4, TAP 0.1.0, schemas, vectors, runtime, workflows, credentials, infrastructure, production, repository settings, or main. It does not close CAR8/CAR9/CAR10 findings and does not authorize implementation or merge.
