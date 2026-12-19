@@ -43,3 +43,12 @@ Date: 2026-12-19
 Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md
 
 Propose shared wire-contract parity, claims-only grant plus standard signed transport, identity-bound digest objects, resource migration and destination-set semantics, distinct execution and result-receipt deadlines, worker-visible one-attempt behavior, shared result statuses, and artifact preflight. This is not acceptance or implementation authorization. Existing PDR/schemas/vectors remain unchanged. Four CAR4 design findings remain OPEN.
+
+
+## W-007 — Public canonical protocol resolution 0.1.2
+
+Status: PROPOSED
+Date: 2026-12-19
+Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.2.md
+
+Propose mandatory signed deadlines with exclusive boundary semantics; SHA-256/lowercase-hex digest objects with exact byte preimages and deterministic ASCII input ordering; explicit resource applicability and canonical TCP destination tuples; and a Result status truth table separated from controller disposition. CAR4 is resolved at proposal level only; CAR5 findings remain open. No PDR/schema/vector is accepted or changed and no worker implementation is authorized.
