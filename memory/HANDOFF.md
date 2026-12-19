@@ -48,3 +48,13 @@ Audit: memory/AUDITS/2026-12-19-canonical-protocol-resolution-audit.md (CWP-CAR4
 The resolution adds public/shared parity boundaries, illustrative wire shapes, digest objects, resource migration and destination-set semantics, separate start/execution/expiry/result-receipt deadlines, worker-visible lease/result behavior, artifact preflight, and coordinated migration. Four CAR4 findings remain OPEN (2 HIGH, 2 MEDIUM). CAR3 and AR2 findings remain open.
 
 Next: resolve deadline source/binding, digest encoding/order, resource applicability/destination identity, and status-dependent result field constraints. Then prepare a coordinated PDR/schema/docs/vector migration proposal for explicit review. No schema freeze or worker implementation.
+
+
+## Latest stage: public canonical protocol resolution 0.1.2
+
+Resolution: `contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.2.md` (CWP-CPR-0.1.2), PROPOSED — NOT FROZEN.
+Audit: `memory/AUDITS/2026-12-19-canonical-protocol-resolution-0.1.2-review.md` (CWP-CAR5-2026-12-19-001).
+
+The public proposal resolves CAR4 at design-document level: mandatory signed deadlines; SHA-256/lowercase-hex digest profile and deterministic input ordering; explicit resource applicability and canonical TCP endpoint tuples; Result status truth table and separate controller disposition. CAR4 is not independently validated or formally closed. CAR5 records five open gates: timestamp parser/skew, network enforcement, immutable task-registry binding, lease-consumption availability trade-off, and task-runtime exit semantics.
+
+Next: review CAR5 and resolve those validation/design gates before coordinated PDR/schema/vector migration. Existing PDR/schemas/vectors remain unchanged. No runtime, workflow, runner, dispatch, key, secret, Vault, relay, infrastructure, main change, or merge.
