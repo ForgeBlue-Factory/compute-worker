@@ -145,3 +145,12 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Document contains FR-001..020, NFR/SEC requirements, AC-001..022, and a proposed 20-case test catalogue. All are proposed; no tests executed.
 - Review unresolved durability boundary, receipt identity/byte binding, replay reservation lifecycle, time evidence/interval semantics, recovery precedence, outbox atomicity, response contract, retention, quotas, and operator adjudication.
 - ODR-002 Alternative A remains OWNER-SELECTED — CONDITIONAL. CPR Lease terminalization Option A/B remains independently OPEN. Do not infer either option or authorize runtime from this document.
+
+
+## Latest handoff — Durable Receipt Ledger Design 0.1.0
+
+- Read `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md` and CAR16 at `memory/AUDITS/2026-12-19-durable-receipt-ledger-design-cross-audit.md`.
+- Proposal is architecture-neutral: it compares single-node durable commit, synchronous replication, asynchronous replication, append-log plus payload store, and transactional database patterns without selecting one. It defines append-before-ACK, exact-byte/idempotency, fail-closed, fencing, recovery, ACK semantics, and a failure matrix.
+- Public counterpart: `contracts/protocol/DURABLE-RECEIPT-LEDGER-DESIGN-0.1.0.md`; paired text parity verified after normalization.
+- CAR16 is a documentation-level author cross-review only. No fault injection, restore rehearsal, independent security review, or runtime test was performed.
+- ODR-001 Model A and ODR-002 Alternative A remain conditional. CPR Lease terminalization A/B remains separately OPEN. Next step: resolve DRL-DEC-001..012 with explicit evidence/owner choices before normative protocol or implementation planning. Do not select storage topology or authorize runtime by inference.
