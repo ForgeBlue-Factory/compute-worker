@@ -122,3 +122,12 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
 - ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
 - No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
+
+
+## ODR-002 decision analysis — 2026-12-19
+
+- Added `contracts/protocol/ODR-002-TIME-UNSAFE-SUBMISSION-DECISION-ANALYSIS-0.1.0.md` (CWP-ODR2-DA-0.1.0), decision-support only; no owner option selected.
+- Added cross-audit `memory/AUDITS/2026-12-19-odr-002-decision-analysis-cross-audit.md` (CWP-CAR13-2026-12-19-001).
+- Analysis separates authentication, durable receipt, time classification, result disposition, Lease terminalization, and artifact promotion. It compares three alternatives and details recovery, replay/conflict, revocation, deadline-expiry, and worker-visible response questions.
+- ODR-002 remains OPEN. ODR-001 remains OWNER-SELECTED — CONDITIONAL; ODR-003..006 remain OPEN; CPR Lease terminalization A/B remains undecided.
+- No normative protocol, PDR, schema, vector, runtime, workflow, credential, infrastructure, production, settings, or main changes. No tests or execution; no merge or implementation authorization.
