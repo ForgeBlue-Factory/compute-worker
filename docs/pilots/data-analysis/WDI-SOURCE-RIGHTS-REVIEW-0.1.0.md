@@ -44,3 +44,10 @@ World Bank default dataset terms allow broad reuse of World Bank-produced open d
 ## Boundary
 
 This is a documentation-level public-source review, not legal advice or legal clearance. No dataset values, API series, bulk files, or source data were downloaded; no coverage analysis or artifact digest exists. No dataset or indicator is approved. The manifest remains CANDIDATE_NOT_APPROVED / PUBLIC_DERIVED / public_worker_dispatch_eligible=false. WDI-ELIG-001 remains conditional and ineffective; default-deny remains active. No task registration, policy activation, runtime, workflow, runner, dispatch, credentials, infrastructure, production, main change, or merge.
+
+
+## 5. Owner use-scope clarification — CAR28
+
+The owner clarified that the intended use is personal, non-commercial internal testing on owner-controlled machines, with no publication, resale, client work or business decision use. Commercial-use analysis is therefore not a gating objective for this bounded purpose; attribution, non-commercial-use and source-specific conditions remain applicable.
+
+The exact WDI metadata source map lists four candidate indicators as CC BY 4.0 and `EN.ATM.CO2E.PC` as CC BY-NC 4.0. The CO2 license is compatible with the stated non-commercial purpose only while that purpose remains non-commercial and attribution is retained. Do not publish, sell, sublicense or redistribute CO2 data or derived artifacts under this scope. Transfer to a public/third-party-operated worker is not authorized; intended execution is on owner-controlled machines. All five remain dataset-level candidates pending a pinned snapshot, coverage checks and approvals. The retained RIGHTS_REVIEW_REQUIRED label is an artifact-level conservative gate, not a finding that personal non-commercial testing is categorically prohibited.
