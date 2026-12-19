@@ -114,3 +114,11 @@ No executable worker, workflow, runner, dispatch endpoint, secret, Vault integra
 - Added `memory/AUDITS/2026-12-19-result-receipt-owner-decision-brief-review.md` (CWP-CAR11-2026-12-19-001).
 - The brief presents ODR-001..006 with advisory recommendations and explicit OPEN state. CPR Lease terminalization Option A/B remains a separate owner decision. No recommendation is an accepted decision; silence or further documentation is not approval.
 - No PDR/CPR/TAP/schema/vector/worker/runtime/workflow/credential/infrastructure/production/settings/main changes. No tests or implementation authorization.
+
+
+## ODR-001 owner decision — 2026-12-19
+
+- Owner selected Model A: durable authenticated-ingress receipt ledger, conditionally.
+- Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
+- ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
+- No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
