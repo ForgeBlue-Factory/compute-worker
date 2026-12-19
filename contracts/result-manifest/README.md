@@ -1,22 +1,22 @@
-# Public Result Manifest — Contract Requirements
+# Public Result Manifest — Draft Contract
 
-Status: draft requirements; no stable wire schema.  
+Status: DRAFT / NOT FROZEN. All worker output is untrusted.
 Date: 2026-12-19
 
-A result manifest is expected to include:
+## Required binding fields
 
-- protocol version, task ID, attempt ID, and lease reference;
-- worker identifier and declared runtime identity;
-- execution status and bounded timestamps;
-- artifact paths, media types, byte sizes, and cryptographic digests;
-- bounded diagnostic references;
-- declared resource usage;
-- provenance metadata where available.
+A result MUST include `protocol_version`, `task_id`, `attempt_id`, `lease_id`, `grant_id`, and `grant_sha256` (the digest of the exact signed grant bytes). It also includes worker/runtime identity claims, bounded timestamps, terminal status, artifact inventory, and declared resource usage.
 
-## Validation expectations
+Use `lease_id` consistently; the older phrase “lease reference” is intentionally retired because it is ambiguous. Identifiers are distinct and must match the controller's authoritative grant and lease state.
 
-The receiving controller should independently validate task binding, authorization/lease validity, artifact paths, digest values, file sizes, media types, and output policy. A manifest is a worker-supplied claim and does not independently establish that execution was trustworthy.
+## Artifact and resource validation
 
-## Unsafe output handling
+Each artifact declares a relative path, media type, byte size, and SHA-256 digest. The controller must independently recompute size and digest after transfer and validate path containment, symlinks, duplicate/case-colliding names, undeclared files, media type, archive safety, and grant limits. Never execute artifacts while validating them.
 
-Never execute output files during packaging or validation. Reject or quarantine path traversal, unexpected files, oversized artifacts, unsupported media types, and digest mismatches.
+Worker-reported resource use and runtime identity are claims, not attestation. Compare against independent enforcement evidence when available. A JSON Schema cannot prove actual resource enforcement, worker identity, or cryptographic authenticity.
+
+## Schema and rejection
+
+See [result-manifest.schema.json](../schemas/result-manifest.schema.json). Reject or quarantine mismatched task/attempt/lease/grant IDs, grant digest mismatch, stale/replayed leases, unsafe paths, unexpected files, digest/size mismatch, excessive output, unsupported media, and policy violations.
+
+The shared protocol remains proposed and not frozen. See [PDR-001](../protocol/PDR-001-TASK-GRANT.md).
