@@ -35,3 +35,11 @@ Date: 2026-12-19
 Record: contracts/protocol/PDR-001-TASK-GRANT.md
 
 The task envelope is not authorization. A future worker contract requires a signed grant bound to task_id, attempt_id, lease_id, grant_id, audience, immutable input/task digests, permitted capabilities, resource ceilings, validity interval, nonce, and signing-key ID. One lease authorizes one attempt; retries receive new attempt/lease/grant IDs and nonce. The controller is authoritative for atomic replay prevention and result acceptance. Candidate signature details remain subject to independent review; no wire schema is frozen and no runtime implementation is authorized.
+
+## W-006 — Public canonical protocol resolution 0.1.1
+
+Status: PROPOSED
+Date: 2026-12-19
+Record: contracts/protocol/CANONICAL-PROTOCOL-RESOLUTION-0.1.1.md
+
+Propose shared wire-contract parity, claims-only grant plus standard signed transport, identity-bound digest objects, resource migration and destination-set semantics, distinct execution and result-receipt deadlines, worker-visible one-attempt behavior, shared result statuses, and artifact preflight. This is not acceptance or implementation authorization. Existing PDR/schemas/vectors remain unchanged. Four CAR4 design findings remain OPEN.
