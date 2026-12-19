@@ -121,3 +121,11 @@ Owner must explicitly ACCEPT, SELECT another option, DEFER pending named evidenc
 - Append-before-ack durability, authenticated-byte binding, unique receipt identity, failover, crash recovery, and idempotent Lease/outbox reconciliation remain proof gates; no ledger or runtime is implemented.
 - ODR-002..006 remain OPEN. CPR Lease terminalization A/B remains separate and undecided.
 - No PDR/CPR/TAP/schema/vector/runtime/workflow/credential/infrastructure/production/main changes; no merge or implementation authorization.
+
+
+## Latest handoff — ODR-002 TIME_UNSAFE decision analysis
+
+- Decision-support document: `contracts/protocol/ODR-002-TIME-UNSAFE-SUBMISSION-DECISION-ANALYSIS-0.1.0.md`.
+- Cross-audit: `memory/AUDITS/2026-12-19-odr-002-decision-analysis-cross-audit.md` (CWP-CAR13-2026-12-19-001).
+- The analysis compares durable receipt + quarantine + deferred disposition; quarantine without authoritative receipt-time status; and explicit conservative terminalization. It distinguishes replay reservation from Lease consumption and enumerates recovery, expiry, revocation, crash, duplicate/conflict, artifact, and response semantics.
+- No option is selected. ODR-002 remains OPEN. Obtain explicit owner choice or DEFER with named evidence. ODR-003..006 and Lease A/B remain open. No normative protocol or implementation changes.
