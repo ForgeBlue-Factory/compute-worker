@@ -267,3 +267,8 @@ Added standard-library-only public test support:
 - `tests/README.md`
 
 The 19 test methods cover the canonical public synthetic fixture, strict byte/CSV constraints, finite numeric values, duplicate composite keys, expected per-entity arithmetic, deterministic reference JSON, and in-memory negative cases. The public repository has no production parser, EDA engine, Worker entry point, or result serializer; these are fixture-level reference tests only, not production implementation tests. CAR36 is PASS WITH OPEN GATES for static source/document review only. All 19 tests remain NOT RUN. No compile, Python execution, workflow, Actions run, runner, runtime, dispatch, local write, laptop write, private-data transfer, policy activation, or task registration occurred.
+
+
+## CAR37 — Public Worker architecture review, Stage 01 (2026-12-20)
+
+Added `memory/AUDITS/2026-12-20-factory-architecture-review-stage-01.md` (CWP-CAR37-2026-12-20-001). Static review confirms this repository is a public-safe contract/reference-test foundation, not a production Worker or compute service. Findings: no production Worker parser/Grant verifier/entry point/EDA engine/result serializer; public Actions remains repository-project CI only, not arbitrary compute; result manifest contract has no operational transfer protocol; worker identity/provenance remain claims without executor assurance; 19 fixture-reference tests are NOT RUN and are not production tests; reference summary `first/last/change` depends on input order because periods are validated for membership but rows are neither required to be chronological nor sorted. PASS WITH OPEN GATES applies only to static review. No tests/workflows/runners/runtime/dispatch/credentials/infrastructure/main change/merge.
