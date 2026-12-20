@@ -254,3 +254,13 @@ Only intentionally public and cleared inputs may enter a public lane. Synthetic 
 ## Synthetic EDA fixture and public test matrix / CAR35 — 2026-12-20
 
 Added `tests/fixtures/synthetic/eda-smoke-v1.csv` (CWP-SYN-EDA-001), its provenance/expected-summary README, `docs/testing/PUBLIC-WORKER-TEST-MATRIX-0.1.0.md` (CWP-PWTM-0.1.0), and `memory/AUDITS/2026-12-20-synthetic-fixture-test-matrix-review.md` (CWP-CAR35-2026-12-20-001). The 12-row fixture is manually authored synthetic data and is not copied from real-world or private observations. Public tests are limited to repository-owned parsing, schema, deterministic summary, serialization and negative-input behavior. Private Control Plane security and private data remain excluded. All test cases are NOT RUN; no workflow, runner, runtime, dispatch, credential, infrastructure or local execution was created or activated. CAR35 is PASS WITH OPEN GATES for static fixture/document review only.
+
+
+## CAR36 — Fixture-level reference test source (2026-12-20)
+
+Added standard-library-only public test support:
+- `tests/fixture_contract.py`
+- `tests/test_synthetic_fixture_contract.py`
+- `tests/README.md`
+
+The 19 test methods cover the canonical public synthetic fixture, strict byte/CSV constraints, finite numeric values, duplicate composite keys, expected per-entity arithmetic, deterministic reference JSON, and in-memory negative cases. The public repository has no production parser, EDA engine, Worker entry point, or result serializer; these are fixture-level reference tests only, not production implementation tests. CAR36 is PASS WITH OPEN GATES for static source/document review only. All 19 tests remain NOT RUN. No compile, Python execution, workflow, Actions run, runner, runtime, dispatch, local write, laptop write, private-data transfer, policy activation, or task registration occurred.
