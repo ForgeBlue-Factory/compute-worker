@@ -242,3 +242,10 @@ CAR30: CWP-CAR30-2026-12-20-001, PASS WITH OPEN GATES for public notice consiste
 ## Local EDA rehearsal design / CAR31 — 2026-12-20
 
 Added public-safe design notice `docs/pilots/data-analysis/LOCAL-EDA-REHEARSAL-PROFILE-0.1.0.md` (CWP-LERP-0.1.0). It specifies a local owner-controlled, standard-library-only baseline, fixed-input digest verification without exposing the private digest, deterministic outputs, separate verification, resource targets, and no-network/no-credentials boundary. Raw dataset bytes and private manifest remain only in the private Control Plane repository. CAR31: CWP-CAR31-2026-12-20-001, PASS WITH OPEN GATES for document consistency only. All execution criteria remain open; no harness, code, local execution, Worker runtime, workflow, runner, dispatch, policy activation, credentials, infrastructure, production change, main change, or merge occurred. DATASET_EDA_V1 remains unregistered; effective workload policy unchanged and PUBLIC_DERIVED dispatch remains blocked.
+
+
+## GitHub-first Worker execution model / CAR34 — 2026-12-20
+
+Added `docs/architecture/GITHUB-FIRST-WORKER-EXECUTION-MODEL-0.1.0.md` (CWP-GFWEM-0.1.0) and `memory/AUDITS/2026-12-20-github-first-architecture-cross-review.md` (CWP-CAR34-2026-12-20-001). The notice distinguishes a public source repository from an operational compute executor. It proposes only bounded project-specific public CI as a future candidate, subject to current GitHub terms and usage limits; public Actions is not described as unlimited or general-purpose free compute.
+
+Only intentionally public and cleared inputs may enter a public lane. Synthetic fixtures are preferred. Private Control Plane data, credentials, policies, and personal/restricted pilot inputs remain excluded. No workflow, runner, Worker runtime, dispatch, policy activation, credential, infrastructure, or production resource was created or activated. CAR34 is PASS WITH OPEN GATES for public document consistency only.
