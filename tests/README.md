@@ -8,6 +8,8 @@ that a Worker implementation works.
 
 ## Scope
 
+The current suite defines 19 test methods. They are source-only and all remain NOT RUN.
+
 - Standard-library-only Python tests.
 - Canonical input: `fixtures/synthetic/eda-smoke-v1.csv`.
 - In-memory negative mutations; the canonical fixture is never rewritten.
