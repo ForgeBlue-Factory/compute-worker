@@ -28,6 +28,10 @@ def parse_fixture(raw: bytes) -> list[dict[str, str]]:
         text = raw.decode("utf-8", errors="strict")
     except UnicodeDecodeError as exc:
         raise FixtureContractError("input is not valid UTF-8") from exc
+    if text.startswith("\\ufeff"):
+        raise FixtureContractError("UTF-8 BOM is not permitted")
+    if "\\r" in text:
+        raise FixtureContractError("only LF line endings are permitted")
 
     try:
         reader = csv.DictReader(io.StringIO(text, newline=""), strict=True)
