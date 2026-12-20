@@ -72,6 +72,14 @@ class SyntheticFixtureContractTests(unittest.TestCase):
         with self.assertRaises(FixtureContractError):
             parse_fixture(b"entity,period,metric,value,unit\n\xff")
 
+    def test_utf8_bom_is_rejected(self) -> None:
+        with self.assertRaises(FixtureContractError):
+            parse_fixture(b"\\xef\\xbb\\xbf" + self.raw)
+
+    def test_crlf_line_endings_are_rejected(self) -> None:
+        with self.assertRaises(FixtureContractError):
+            parse_fixture(self.raw.replace(b"\\n", b"\\r\\n"))
+
     def test_duplicate_composite_key_is_rejected(self) -> None:
         rows = [[r[h] for h in EXPECTED_HEADER] for r in self.rows]
         rows.append(rows[0][:])
