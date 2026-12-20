@@ -1,0 +1,5 @@
+# 2026-12-20 — PUBLIC_DERIVED Exception Pathway Proposal / CAR25
+
+Added `docs/pilots/data-analysis/PUBLIC-DERIVED-NARROW-EXCEPTION-PATHWAY-0.1.0.md` (CWP-PDA-0.1.0), a public-safe, non-effective notice describing a narrow exact-digest/slice/task/audience/policy/expiry-bound exception pathway. It preserves default-deny and does not relabel PUBLIC_DERIVED data. Required future gates include source and per-component rights evidence, privacy review, deterministic classification, human approval, no-egress containment, resource ceilings, controller-side output validation/quarantine, expiry and revocation.
+
+Added `memory/AUDITS/2026-12-20-public-derived-exception-pathway-cross-audit.md` (CWP-CAR25-2026-12-20-001): PASS WITH OPEN GATES for document consistency only, not independent assurance. WDI-DATA-001 remains OPEN; manifest remains CANDIDATE_NOT_APPROVED / PUBLIC_DERIVED / dispatch_eligible=false. CPR Lease A/B remains independently OPEN. No policy activation, data download/analysis, runtime, workflow, runner, credentials, infrastructure, dispatch, main change or merge. Documentation-only; Draft PR retained.

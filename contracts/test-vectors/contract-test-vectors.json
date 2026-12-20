@@ -1,0 +1,200 @@
+{
+  "profile": "forgeblue-compute-contract-vectors-draft",
+  "status": "DRAFT / NOT FROZEN",
+  "date": "2026-12-19",
+  "scope": "Structural and semantic contract review only. These vectors do not exercise cryptographic verification, trusted issuer/key configuration, atomic replay storage, worker isolation, resource enforcement, or artifact transfer.",
+  "fixtures": {
+    "task_valid": {
+      "protocol_version": "0.1.0",
+      "task_id": "task-demo-0001",
+      "attempt_id": "attempt-demo-0001",
+      "task_type": "synthetic.echo",
+      "classification": "public-safe",
+      "inputs": [
+        {
+          "name": "input.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size_bytes": 18,
+          "media_type": "application/json"
+        }
+      ],
+      "resource_limits": {
+        "cpu_millis": 500,
+        "memory_bytes": 67108864,
+        "wall_time_seconds": 30,
+        "disk_bytes": 1048576,
+        "max_output_bytes": 1048576,
+        "max_file_count": 4,
+        "max_file_bytes": 524288
+      },
+      "deadline": "2099-01-01T00:00:00Z",
+      "idempotency_key": "demo-idem-0001",
+      "requested_capabilities": [
+        "input.read"
+      ],
+      "expected_result": {
+        "schema_id": "synthetic.echo.v1",
+        "max_artifacts": 1
+      }
+    },
+    "grant_valid": {
+      "protocol_version": "0.1.0",
+      "issuer": "control-plane:test",
+      "audience": "worker:test",
+      "task_id": "task-demo-0001",
+      "attempt_id": "attempt-demo-0001",
+      "lease_id": "lease-demo-0001",
+      "grant_id": "grant-demo-0001",
+      "task_definition_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "input_digests": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ],
+      "allowed_capabilities": [
+        "input.read"
+      ],
+      "resource_limits": {
+        "cpu_millis": 500,
+        "memory_bytes": 67108864,
+        "wall_time_seconds": 30,
+        "disk_bytes": 1048576,
+        "max_output_bytes": 1048576,
+        "max_file_count": 4,
+        "max_file_bytes": 524288
+      },
+      "issued_at": "2026-12-19T00:00:00Z",
+      "not_before": "2026-12-19T00:00:00Z",
+      "expires_at": "2099-01-01T00:00:00Z",
+      "nonce": "TEST-ONLY-NONCE-00000001",
+      "key_id": "test-key-not-trusted",
+      "policy_decision_version": "policy-test-v1",
+      "signature": "TEST-ONLY-NOT-CRYPTOGRAPHIC"
+    },
+    "result_valid": {
+      "protocol_version": "0.1.0",
+      "task_id": "task-demo-0001",
+      "attempt_id": "attempt-demo-0001",
+      "lease_id": "lease-demo-0001",
+      "grant_id": "grant-demo-0001",
+      "grant_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "worker_id": "worker:test",
+      "runtime_identity": "unattested:test-runtime",
+      "started_at": "2026-12-19T00:00:01Z",
+      "finished_at": "2026-12-19T00:00:02Z",
+      "status": "succeeded",
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": "out/result.json",
+          "media_type": "application/json",
+          "size_bytes": 18,
+          "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+        }
+      ],
+      "resource_usage": {
+        "cpu_millis": 12,
+        "memory_peak_bytes": 1048576,
+        "wall_time_seconds": 1,
+        "disk_peak_bytes": 1024,
+        "output_bytes": 18
+      },
+      "diagnostics": {
+        "summary": "Synthetic fixture only"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "PV-001",
+      "fixture": "task_valid",
+      "mutation": "none",
+      "expected": "ACCEPT_STRUCTURALLY",
+      "note": "Does not authorize execution."
+    },
+    {
+      "id": "PV-002",
+      "fixture": "grant_valid",
+      "mutation": "none",
+      "expected": "ACCEPT_STRUCTURALLY_ONLY",
+      "note": "Signature is an explicit placeholder; MUST NOT pass cryptographic verification."
+    },
+    {
+      "id": "PV-003",
+      "fixture": "result_valid",
+      "mutation": "none",
+      "expected": "ACCEPT_STRUCTURALLY_ONLY",
+      "note": "Digests are illustrative; controller must recompute from actual bytes."
+    },
+    {
+      "id": "NV-001",
+      "fixture": "task_valid",
+      "mutation": "remove attempt_id",
+      "expected": "REJECT_SCHEMA"
+    },
+    {
+      "id": "NV-002",
+      "fixture": "task_valid",
+      "mutation": "set classification to private",
+      "expected": "REJECT_SCHEMA"
+    },
+    {
+      "id": "NV-003",
+      "fixture": "task_valid",
+      "mutation": "set protocol_version to unsupported major version",
+      "expected": "REJECT_POLICY_OR_VERSION"
+    },
+    {
+      "id": "NV-004",
+      "fixture": "grant_valid",
+      "mutation": "set expires_at earlier than trusted current time",
+      "expected": "REJECT_EXPIRED_GRANT"
+    },
+    {
+      "id": "NV-005",
+      "fixture": "grant_valid",
+      "mutation": "set audience to a different worker identity",
+      "expected": "REJECT_AUDIENCE"
+    },
+    {
+      "id": "NV-006",
+      "fixture": "grant_valid",
+      "mutation": "reuse nonce or lease_id for a second attempt",
+      "expected": "REJECT_REPLAY"
+    },
+    {
+      "id": "NV-007",
+      "fixture": "result_valid",
+      "mutation": "change attempt_id or lease_id so it differs from authoritative grant",
+      "expected": "REJECT_BINDING"
+    },
+    {
+      "id": "NV-008",
+      "fixture": "result_valid",
+      "mutation": "change grant_sha256",
+      "expected": "REJECT_GRANT_DIGEST"
+    },
+    {
+      "id": "NV-009",
+      "fixture": "result_valid",
+      "mutation": "change artifact path to ../outside.txt",
+      "expected": "REJECT_ARTIFACT_PATH"
+    },
+    {
+      "id": "NV-010",
+      "fixture": "result_valid",
+      "mutation": "change artifact digest or declared size from transferred bytes",
+      "expected": "QUARANTINE_ARTIFACT"
+    },
+    {
+      "id": "NV-011",
+      "fixture": "task_valid",
+      "mutation": "request a capability absent from verified grant",
+      "expected": "REJECT_CAPABILITY"
+    },
+    {
+      "id": "NV-012",
+      "fixture": "result_valid",
+      "mutation": "report output/resource use above grant ceiling",
+      "expected": "QUARANTINE_RESOURCE_LIMIT"
+    }
+  ]
+}

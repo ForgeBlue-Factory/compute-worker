@@ -1,0 +1,230 @@
+{
+  "manifest_version": "0.1.0",
+  "status": "CANDIDATE_NOT_APPROVED",
+  "source": {
+    "publisher": "World Bank",
+    "dataset": "World Development Indicators",
+    "catalog_url": "https://datatopics.worldbank.org/world-development-indicators/"
+  },
+  "selection": {
+    "indicators": [
+      {
+        "code": "SP.POP.TOTL",
+        "name": "Population, total",
+        "unit": "persons"
+      },
+      {
+        "code": "NY.GDP.PCAP.KD",
+        "name": "GDP per capita (constant 2015 US$)",
+        "unit": "constant 2015 US$ per person"
+      },
+      {
+        "code": "SP.DYN.LE00.IN",
+        "name": "Life expectancy at birth, total",
+        "unit": "years"
+      },
+      {
+        "code": "SL.UEM.TOTL.ZS",
+        "name": "Unemployment, total (modeled ILO estimate)",
+        "unit": "percent of total labor force"
+      },
+      {
+        "code": "EN.ATM.CO2E.PC",
+        "name": "CO2 emissions (metric tons per capita)",
+        "unit": "metric tons per person"
+      }
+    ],
+    "geographies": [
+      {
+        "code": "WLD",
+        "name": "World"
+      },
+      {
+        "code": "EAS",
+        "name": "East Asia & Pacific"
+      },
+      {
+        "code": "ECS",
+        "name": "Europe & Central Asia"
+      },
+      {
+        "code": "LCN",
+        "name": "Latin America & Caribbean"
+      },
+      {
+        "code": "MNA",
+        "name": "Middle East, North Africa, Afghanistan & Pakistan (excluding high income)"
+      },
+      {
+        "code": "NAC",
+        "name": "North America"
+      },
+      {
+        "code": "SAS",
+        "name": "South Asia"
+      },
+      {
+        "code": "SSF",
+        "name": "Sub-Saharan Africa"
+      }
+    ],
+    "start_year": 2000,
+    "end_year": 2020,
+    "release_or_retrieval_date": null,
+    "note": "Candidate scope only. Coverage was measured for four source-2 indicators; EN.ATM.CO2E.PC remains unresolved through the tested Indicators API route. MNA's official aggregate definition is broader than the former shorthand label."
+  },
+  "license": {
+    "status": "UNVERIFIED",
+    "license_name": null,
+    "evidence_url": "https://datacatalog.worldbank.org/public-licenses",
+    "third_party_exceptions_reviewed": false,
+    "attribution_text": null,
+    "note": "Metadata-level license fields have been observed (four CC BY 4.0; EN.ATM.CO2E.PC CC BY-NC 4.0). Dataset/artifact-level verification remains pending because no exact snapshot or artifact is pinned."
+  },
+  "artifact": {
+    "filename": null,
+    "media_type": null,
+    "size_bytes": null,
+    "sha256": null
+  },
+  "classification": "PUBLIC_DERIVED",
+  "public_worker_dispatch_eligible": false,
+  "blockers": [
+    "Exact WDI snapshot/retrieval date and artifact are not selected",
+    "Privacy/security review is incomplete",
+    "Conditional WDI-ELIG-001 policy pathway is not effective; dataset-specific approval is absent",
+    "No dataset artifact has been downloaded or digest-pinned",
+    "Full 5 x 8 x 21 coverage is not established: four indicators were measured complete, while EN.ATM.CO2E.PC remains unresolved through the tested API route",
+    "Public/third-party worker transfer is not authorized; intended execution boundary is owner-controlled machines",
+    "Attribution and exact retrieval-time metadata/license evidence must be retained with any future artifact",
+    "EN.ATM.CO2E.PC is listed under archived source 57; tested Indicators API data query returned error 175 (indicator not found / may have been deleted or archived); exact archive retrieval route and coverage remain unresolved",
+    "Owner confirmation required: MNA means Middle East, North Africa, Afghanistan & Pakistan (excluding high income), not simply Middle East & North Africa",
+    "Four source-2 indicators returned 168/168 non-null observations each for 8 aggregates × 21 years; this does not establish underlying country-level completeness or methodological quality",
+    "Exact snapshot/retrieval parameters and retained raw artifact bytes are not pinned"
+  ],
+  "candidate_scope_revision": "0.1.1",
+  "owner_decision": {
+    "decision_id": "CWP-WDI-DATA-001-ODR-0.1.0",
+    "decision": "ACCEPT_WITH_MODIFICATIONS",
+    "scope_only": true,
+    "dataset_approved": false,
+    "dispatch_authorized": false
+  },
+  "intended_use": {
+    "scope": "PERSONAL_NONCOMMERCIAL_INTERNAL_TEST_ONLY",
+    "execution_boundary": "OWNER_CONTROLLED_MACHINES",
+    "outputs_published": false,
+    "commercial_use": false,
+    "external_worker_transfer_authorized": false,
+    "owner_decision_id": "CWP-WDI-USE-0.1.0"
+  },
+  "metadata_review": {
+    "reviewed_at": "2026-12-20",
+    "wdi_catalog_update_date": "2026-12-16",
+    "source_mapping_document": "docs/pilots/data-analysis/WDI-INDICATOR-METADATA-SOURCE-MAP-0.1.0.md",
+    "indicators": [
+      {
+        "code": "SP.POP.TOTL",
+        "metadata_license": "CC BY 4.0",
+        "reference_period": "1960-2025",
+        "aggregation_method": "sum"
+      },
+      {
+        "code": "NY.GDP.PCAP.KD",
+        "metadata_license": "CC BY 4.0",
+        "reference_period": "1960-2025",
+        "aggregation_method": "weighted_average"
+      },
+      {
+        "code": "SP.DYN.LE00.IN",
+        "metadata_license": "CC BY 4.0",
+        "reference_period": "1960-2024",
+        "aggregation_method": "weighted_average"
+      },
+      {
+        "code": "SL.UEM.TOTL.ZS",
+        "metadata_license": "CC BY 4.0",
+        "reference_period": "1991-2025",
+        "aggregation_method": "weighted_average",
+        "methodology_caveat": "Includes model-imputed observations; WDI metadata warns imputed values have high uncertainty and should not be used for country comparisons or rankings."
+      },
+      {
+        "code": "EN.ATM.CO2E.PC",
+        "metadata_license": "CC BY-NC 4.0",
+        "reference_period": "1990-2020",
+        "aggregation_method": "weighted_average",
+        "source": "Climate Watch Historical GHG Emissions (1990-2020), 2023, WRI",
+        "restriction": "Non-commercial use with attribution; no publication, sale, sublicensing or redistribution under the current owner scope."
+      }
+    ],
+    "coverage_verified": false,
+    "artifact_pinned": false,
+    "coverage_assessment_document": "docs/pilots/data-analysis/WDI-COVERAGE-AND-MISSINGNESS-ASSESSMENT-0.1.0.md"
+  },
+  "coverage_assessment": {
+    "reviewed_at": "2026-12-20",
+    "wdi_source_2_lastupdated": "2026-12-16",
+    "window": "2000-2020 inclusive",
+    "geographies": [
+      "WLD",
+      "EAS",
+      "ECS",
+      "LCN",
+      "MNA",
+      "NAC",
+      "SAS",
+      "SSF"
+    ],
+    "expected_cells_per_indicator": 168,
+    "results": [
+      {
+        "code": "SP.POP.TOTL",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "NY.GDP.PCAP.KD",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "SP.DYN.LE00.IN",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "SL.UEM.TOTL.ZS",
+        "source_id": 2,
+        "rows": 168,
+        "nonnull": 168,
+        "nulls": 0,
+        "coverage_percent": 100,
+        "status": "API_COVERAGE_COMPLETE"
+      },
+      {
+        "code": "EN.ATM.CO2E.PC",
+        "source_id": 57,
+        "rows": null,
+        "nonnull": null,
+        "nulls": null,
+        "coverage_percent": null,
+        "status": "UNRESOLVED_ARCHIVED_API_ERROR_175"
+      }
+    ],
+    "combined_source_2_rows": 672,
+    "full_candidate_coverage_verified": false,
+    "note": "Non-null aggregate API rows do not prove country-level completeness, direct measurement, or methodological quality."
+  }
+}
