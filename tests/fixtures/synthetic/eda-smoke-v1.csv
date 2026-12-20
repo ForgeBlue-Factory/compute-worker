@@ -1,0 +1,13 @@
+entity,period,metric,value,unit
+SYN-A,2025-Q1,synthetic_index,10,arbitrary_units
+SYN-A,2025-Q2,synthetic_index,12,arbitrary_units
+SYN-A,2025-Q3,synthetic_index,14,arbitrary_units
+SYN-A,2025-Q4,synthetic_index,16,arbitrary_units
+SYN-B,2025-Q1,synthetic_index,20,arbitrary_units
+SYN-B,2025-Q2,synthetic_index,18,arbitrary_units
+SYN-B,2025-Q3,synthetic_index,16,arbitrary_units
+SYN-B,2025-Q4,synthetic_index,14,arbitrary_units
+SYN-C,2025-Q1,synthetic_index,5,arbitrary_units
+SYN-C,2025-Q2,synthetic_index,5,arbitrary_units
+SYN-C,2025-Q3,synthetic_index,5,arbitrary_units
+SYN-C,2025-Q4,synthetic_index,5,arbitrary_units
