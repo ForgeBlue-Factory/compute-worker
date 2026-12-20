@@ -1,7 +1,7 @@
 # Public Worker Test Matrix — Synthetic Project Lane 0.1.0
 
 - Document ID: CWP-PWTM-0.1.0
-- Status: PROPOSED — NOT EXECUTED — NOT ACTIVATED
+- Status: PROPOSED — OWNER REVIEW — NOT EXECUTED — NOT ACTIVATED
 - Fixture: CWP-SYN-EDA-001 (`tests/fixtures/synthetic/eda-smoke-v1.csv`)
 - Scope: tests of this public repository's own source, contracts, schemas, parsing and deterministic EDA behavior
 
