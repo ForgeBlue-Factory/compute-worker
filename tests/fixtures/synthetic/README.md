@@ -1,7 +1,7 @@
 # Synthetic EDA Smoke Fixture v1
 
 - Fixture ID: CWP-SYN-EDA-001
-- Status: APPROVED AS A PUBLIC SYNTHETIC TEST FIXTURE
+- Status: PROPOSED — OWNER REVIEW — NOT APPROVED FOR EXECUTION OR DISPATCH
 - Data classification: PUBLIC_SYNTHETIC
 - Rows: 12
 - Columns: 5
