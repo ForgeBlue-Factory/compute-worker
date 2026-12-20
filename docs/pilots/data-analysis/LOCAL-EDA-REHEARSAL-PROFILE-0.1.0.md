@@ -34,3 +34,12 @@ Resource controls must be distinguished as enforced, measured-only, unsupported,
 All local acceptance criteria remain OPEN / NOT RUN. The proposed DATASET_EDA_V1 task type remains unregistered. The effective workload policy remains unchanged; PUBLIC_DERIVED eligibility is not activated. No public dataset artifact, private input bytes, credentials, or execution authority is added here.
 
 No Worker runtime, workflow, runner, dispatch, policy activation, schema/protocol freeze, infrastructure, production change, main-branch change, or merge is authorized.
+
+
+## GitHub-first operating-model amendment — CAR34
+
+The earlier local rehearsal description is retained as historical design context only. GitHub-first repository development and laptop-minimal operation are now the preferred project direction. The private local harness is not part of this public repository and is not an activated Worker implementation.
+
+Any future public project checks must use only intentionally public/cleared source and synthetic fixtures, be bounded to development/testing of this repository, and comply with current GitHub terms and public-runner usage limits. A public repository is not an unlimited/general-purpose compute service. No workflow or Worker execution is active or authorized.
+
+Private or personal pilot data is not included here and must not be transferred to a public/third-party executor without a separate exact-input rights and owner approval decision. See docs/architecture/GITHUB-FIRST-WORKER-EXECUTION-MODEL-0.1.0.md (CWP-GFWEM-0.1.0).
