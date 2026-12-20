@@ -65,3 +65,17 @@ Before any Worker runtime:
 ## 6. Non-actions
 
 No workflow, runner, runtime, dispatch, credential, secret, key, infrastructure, production resource, local file, test process, or generated test output was created or executed by this specification. All tests are NOT RUN.
+
+
+## 7. Fixture-level reference harness — CAR36
+
+Added a standard-library-only reference harness:
+- `tests/fixture_contract.py`
+- `tests/test_synthetic_fixture_contract.py`
+- `tests/README.md`
+
+The 19 test methods cover the canonical 12-row fixture, exact header/domain constraints, finite numeric values, composite-key uniqueness, documented summary arithmetic, deterministic reference serialization, invalid UTF-8/BOM/CRLF, duplicate keys, NaN/±Inf, malformed numbers, missing/extra columns, blank fields, and unknown entity/period/metric/unit values.
+
+Important limitation: the repository still has no production parser, EDA engine, Worker entry point, or result serializer. These tests exercise only a test-support reference validator and the synthetic fixture; they do not establish production behavior. The JSON serialization check is a reference determinism check, not validation of a production artifact serializer.
+
+All tests remain NOT RUN. The documented invocation is not authorization to execute. No workflow or Actions run was created or triggered.
